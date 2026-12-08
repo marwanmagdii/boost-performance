@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#1E0808"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg3)"/>
+  <path d="M250 0 L310 0 L260 180 L200 180 Z" fill="#1466B8" fill-opacity="0.14"/>
+  <path d="M320 0 L360 0 L310 180 L270 180 Z" fill="#1466B8" fill-opacity="0.08"/>
+  <!-- Big oil drop + star -->
+  <path d="M325 32 C325 32 365 82 365 110 C365 132 347 150 325 150 C303 150 285 132 285 110 C285 82 325 32 325 32 Z" fill="#1466B8"/>
+  <path d="M325 48 C325 48 352 84 352 106 C352 122 340 135 325 135 C310 135 298 122 298 106 C298 84 325 48 325 48 Z" fill="#000000" fill-opacity="0.22"/>
+  <polygon points="325,78 331,94 348,94 334,104 339,120 325,110 311,120 316,104 302,94 319,94" fill="#FFFFFF"/>
+</svg>

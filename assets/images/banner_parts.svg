@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A0000"/>
+      <stop offset="55%" stop-color="#B30000"/>
+      <stop offset="100%" stop-color="#1466B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg2)"/>
+  <circle cx="325" cy="90" r="78" fill="#000000" fill-opacity="0.22"/>
+  <!-- Performance brake rotor & caliper -->
+  <circle cx="325" cy="90" r="56" fill="#1C1C1F" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="325" cy="90" r="42" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="325" cy="90" r="22" fill="#000000" stroke="#1466B8" stroke-width="3"/>
+  <circle cx="325" cy="90" r="7" fill="#FFFFFF"/>
+  <!-- Caliper arc -->
+  <path d="M362 48 A56 56 0 0 1 362 132 L346 120 A38 38 0 0 0 346 60 Z" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="358" cy="76" r="3" fill="#1466B8"/>
+  <circle cx="358" cy="104" r="3" fill="#1466B8"/>
+</svg>

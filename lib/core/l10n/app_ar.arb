@@ -1,0 +1,468 @@
+{
+  "@@locale": "ar",
+  "appName": "Boost Performance",
+  "currency": "ج.م",
+  "navHome": "الرئيسية",
+  "navGarage": "جراجي",
+  "navShop": "المتجر",
+  "navRewards": "المكافآت",
+  "navProfile": "حسابي",
+
+  "commonSave": "حفظ",
+  "commonCancel": "إلغاء",
+  "commonDelete": "حذف",
+  "commonEdit": "تعديل",
+  "commonUndo": "تراجع",
+  "commonDone": "تم",
+  "commonNext": "التالي",
+  "commonBack": "رجوع",
+  "commonClose": "إغلاق",
+  "commonApply": "تطبيق",
+  "commonCopy": "نسخ",
+  "commonCopied": "تم النسخ",
+  "commonShare": "مشاركة",
+  "commonMore": "المزيد",
+  "commonAll": "الكل",
+  "commonLoadMore": "عرض المزيد",
+  "commonKm": "كم",
+  "commonDays": "يوم",
+  "commonPts": "نقطة",
+  "commonLater": "لاحقاً",
+  "commonRequired": "هذا الحقل مطلوب",
+  "commonStepOf": "الخطوة {current} من {total}",
+  "@commonStepOf": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "commonDeletedUndo": "تم حذف {item}",
+  "@commonDeletedUndo": {
+    "placeholders": {
+      "item": { "type": "String" }
+    }
+  },
+  "commonPriceEgp": "{amount} ج.م",
+  "@commonPriceEgp": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "commonKmValue": "{value} كم",
+  "@commonKmValue": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+
+  "homeGreeting": "أهلاً يا {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeActiveCar": "العربية الحالية",
+  "homeNoCarTitle": "مفيش عربيات في جراجك لسه",
+  "homeNoCarAction": "أضف عربية",
+  "homeAlertsTitle": "تنبيهات مهمة",
+  "homeNextServiceTitle": "الصيانة الجاية",
+  "homeQuickActions": "اختصارات سريعة",
+  "homeOffersAndNews": "عروض وأخبار",
+  "homeSeeAll": "عرض الكل",
+  "homeAllGood": "كل صياناتك في معادها تمام",
+  "homeCompleteProfile": "كمّل بيانات حسابك",
+  "homeMissingDocPhoto": "{count} مستند ناقصه صورة",
+  "@homeMissingDocPhoto": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "homeUnfinishedCheckout": "عندك طلب لسه ما اكتملش",
+  "homeResumeCheckout": "كمّل الطلب",
+
+  "notificationsTitle": "الإشعارات",
+  "notificationsEmptyTitle": "مفيش إشعارات جديدة دلوقتي",
+  "notificationsEmptyAction": "العودة للرئيسية",
+  "notificationsMarkAllRead": "تحديد الكل كمقروء",
+  "notificationsClear": "مسح",
+
+  "garageTitle": "جراجي",
+  "garageAddCar": "إضافة",
+  "garageMaxCarsReached": "الحد الأقصى 5 عربيات في الجراج",
+  "garageEmptyTitle": "أضف أول عربية ليك عشان نتابع صيانتها",
+  "garageEmptyAction": "أضف عربية",
+  "garageOdometer": "عداد الكيلومترات",
+  "garageUpdateOdometer": "تحديث عداد الكيلومترات",
+  "garageBookService": "احجز خدمة",
+  "garageAddPastService": "تسجيل صيانة سابقة",
+  "garageAddMaintenanceItem": "إضافة بند صيانة",
+  "garageMaintenanceTitle": "جدول الصيانة",
+  "garageStatusOk": "سليمة",
+  "garageStatusDueSoon": "قربت",
+  "garageStatusOverdue": "متأخرة",
+  "garageKmLeft": "باقي {km} كم",
+  "@garageKmLeft": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageKmOver": "متأخرة {km} كم",
+  "@garageKmOver": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageDaysLeft": "باقي {days} يوم",
+  "@garageDaysLeft": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "garageDaysOver": "متأخرة {days} يوم",
+  "@garageDaysOver": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "garageDueDate": "الموعد {date}",
+  "@garageDueDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "garageLastService": "آخر صيانة",
+  "garageInterval": "دورية الصيانة",
+  "garageIntervalSpec": "كل {km} كم أو {months} شهور",
+  "@garageIntervalSpec": {
+    "placeholders": {
+      "km": { "type": "String" },
+      "months": { "type": "int" }
+    }
+  },
+  "garageMarkAsDone": "تم التنفيذ",
+  "garageMarkedDoneToast": "تم تحديث {item} بنجاح",
+  "@garageMarkedDoneToast": {
+    "placeholders": {
+      "item": { "type": "String" }
+    }
+  },
+  "garageOilPunchUnlocked": "مبروك! غيار الزيت المجاني اتفتح في المكافآت!",
+  "garageOdometerCurrent": "القراءة الحالية: {km} كم",
+  "@garageOdometerCurrent": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageOdometerHint": "اكتب قراءة العداد الجديدة (كم)",
+  "garageOdometerLowerError": "مينفعش القراءة الجديدة تكون أقل من {km} كم",
+  "@garageOdometerLowerError": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageOdometerInvalidError": "اكتب رقم عداد صحيح",
+  "garageCorrectMistake": "تصحيح خطأ في القراءة",
+  "garageConfirmCorrection": "تأكيد القراءة الأقل",
+  "garageConfirmCorrectionDesc": "ده هيستبدل قراءة عداد الكيلومترات الحالية بقيمة أقل.",
+  "garageCarBrand": "الماركة",
+  "garageCarModel": "الموديل",
+  "garageCarYear": "سنة الصنع",
+  "garageCarPlate": "رقم اللوحة",
+  "garageCarColor": "اللون",
+  "garageCarOdometer": "عداد الكيلومترات الحالي (كم)",
+  "garageAddCarTitle": "أضف عربية",
+  "garageEditCarTitle": "تعديل بيانات العربية",
+  "garageDeleteCar": "حذف العربية",
+  "garagePastServiceTitle": "تسجيل صيانة سابقة",
+  "garagePastServiceType": "نوع الصيانة",
+  "garagePastServiceDate": "تاريخ الصيانة",
+  "garagePastServiceKm": "العداد وقت الصيانة (كم)",
+  "garagePastServiceCost": "التكلفة (ج.م)",
+  "garagePastServiceSaved": "تم تسجيل الصيانة وإعادة ضبط العداد",
+  "garageCustomItemTitle": "إضافة بند صيانة",
+  "garageCustomItemName": "اسم البند",
+  "garageCustomItemIntervalKm": "كل كام كم",
+  "garageCustomItemIntervalMonths": "كل كام شهر",
+  "garageContactTitle": "مركز خدمة Boost Performance",
+  "garageContactAddress": "القاهرة الجديدة، التجمع الخامس، محور التسعين الشمالي",
+  "garageContactHours": "السبت – الخميس، 9:00 ص – 8:00 م",
+  "garageContactWhatsapp": "واتساب",
+  "garageContactCall": "اتصال",
+  "garageContactWhatsappToast": "جاري فتح محادثة واتساب مع Boost Performance...",
+  "garageContactCallToast": "جاري الاتصال بالخط الساخن 19842...",
+
+  "bookTitle": "احجز خدمة",
+  "bookStepServices": "اختر الخدمات",
+  "bookStepDateTime": "اليوم والمعاد",
+  "bookStepBranch": "اختر الفرع",
+  "bookSelectAtLeastOne": "اختر خدمة واحدة على الأقل للمتابعة",
+  "bookForCar": "لعربيتك {car}",
+  "@bookForCar": {
+    "placeholders": {
+      "car": { "type": "String" }
+    }
+  },
+  "bookConfirm": "تأكيد الحجز",
+  "bookConfirmedTitle": "تم تأكيد الحجز!",
+  "bookConfirmedSubtitle": "مستنيين عربيتك {car} في فرع {branch}.",
+  "@bookConfirmedSubtitle": {
+    "placeholders": {
+      "car": { "type": "String" },
+      "branch": { "type": "String" }
+    }
+  },
+  "bookAddToReminders": "أضف للتنبيهات",
+  "bookAddedToReminders": "تمت الإضافة للتنبيهات",
+  "bookBackToGarage": "العودة لجراجي",
+  "bookCancelBooking": "إلغاء الحجز",
+  "bookCancelledToast": "تم إلغاء الحجز",
+
+  "shopTitle": "المتجر",
+  "shopHeadline": "قطع غيار وزيوت أصلية لطرق مصر — مضمونة لعربيتك.",
+  "shopSearchHint": "ابحث عن زيوت، فلاتر، تيل فرامل...",
+  "shopCatAll": "الكل",
+  "shopCatOil": "زيوت المحرك",
+  "shopCatFilters": "فلاتر",
+  "shopCatBrakes": "فرامل",
+  "shopCatTires": "كاوتش",
+  "shopCatAccessories": "إكسسوارات",
+  "shopFitsMyCar": "مناسب لعربيتي",
+  "shopSoldOut": "نفدت الكمية",
+  "shopSaveAmount": "وفر {amount} ج.م",
+  "@shopSaveAmount": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "shopVatIncluded": "شامل الضريبة",
+  "shopKeySpecs": "أهم المواصفات",
+  "shopFullSpecs": "المواصفات الكاملة",
+  "shopSelectVariant": "اختر النوع",
+  "shopAddToCart": "أضف للسلة",
+  "shopNotifyMe": "نبّهني لما يرجع",
+  "shopNotified": "هنبعتلك تنبيه أول ما يتوفر",
+  "shopOrderAnyway": "اطلبه دلوقتي ويتشحن لاحقاً",
+  "shopSimilarProducts": "منتجات مشابهة",
+  "shopAddedToCartTitle": "اتضاف للسلة",
+  "shopKeepShopping": "كمّل تسوق",
+  "shopGoToCheckout": "إتمام الطلب",
+  "shopViewCart": "عرض السلة",
+  "shopEmptySearch": "مفيش منتجات مطابقة لبحثك",
+  "shopClearFilters": "مسح الفلاتر",
+  "shopGalleryCounter": "{current} من {total}",
+  "@shopGalleryCounter": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "shopQtyLimitMessage": "الحد الأقصى {max} للطلب الواحد",
+  "@shopQtyLimitMessage": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+
+  "cartTitle": "السلة",
+  "cartEmptyTitle": "سلتك فاضية دلوقتي",
+  "cartEmptyAction": "تصفح المتجر",
+  "cartFreeShippingProgress": "باقي {amount} ج.م على الشحن المجاني",
+  "@cartFreeShippingProgress": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "cartFreeShippingUnlocked": "كسبت شحن مجاني!",
+  "cartSuggestedAddon": "إضافة سريعة",
+  "cartPromoHint": "اكتب كود الخصم",
+  "cartCouponApplied": "تم تطبيق كود {code}",
+  "@cartCouponApplied": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "cartUsePoints": "استخدم نقاط Boost Performance",
+  "cartPointsDiscount": "{pts} نقطة (-{amount} ج.م)",
+  "@cartPointsDiscount": {
+    "placeholders": {
+      "pts": { "type": "int" },
+      "amount": { "type": "String" }
+    }
+  },
+  "cartSubtotal": "المجموع الفرعي",
+  "cartDiscount": "خصم الكوبون",
+  "cartPointsUsed": "خصم النقاط",
+  "cartShipping": "الشحن",
+  "cartShippingFree": "مجاني",
+  "cartVatIncludedNote": "شامل 14% ضريبة القيمة المضافة ({amount} ج.م)",
+  "@cartVatIncludedNote": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "cartTotal": "الإجمالي",
+  "cartCheckout": "إتمام الطلب",
+
+  "checkoutTitle": "إتمام الطلب",
+  "checkoutStepContact": "التواصل",
+  "checkoutStepDelivery": "التوصيل",
+  "checkoutStepPayment": "الدفع",
+  "checkoutName": "الاسم بالكامل",
+  "checkoutPhone": "رقم الموبايل",
+  "checkoutPhoneInvalid": "اكتب رقم موبايل مصري صحيح",
+  "checkoutCity": "المحافظة / المنطقة",
+  "checkoutAddress": "الشارع والعمارة",
+  "checkoutBillingSame": "عنوان الفاتورة نفس عنوان التوصيل",
+  "checkoutBillingAddress": "عنوان الفاتورة",
+  "checkoutPayCod": "الدفع عند الاستلام",
+  "checkoutPayCodSub": "ادفع كاش لما الطلب يوصلك",
+  "checkoutPayCard": "بطاقة بنكية",
+  "checkoutPayCardSub": "فيزا أو ماستركارد (نموذج تجريبي)",
+  "checkoutPayWallet": "محفظة إلكترونية",
+  "checkoutPayWalletSub": "فودافون كاش / إنستاباي (تجريبي)",
+  "checkoutCardNumber": "رقم البطاقة (تجريبي)",
+  "checkoutCardExpiry": "MM/YY",
+  "checkoutCardCvv": "CVV",
+  "checkoutWalletNumber": "رقم المحفظة",
+  "checkoutPayButton": "ادفع {amount} ج.م",
+  "@checkoutPayButton": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "checkoutSuccessTitle": "تم تأكيد طلبك!",
+  "checkoutSuccessSubtitle": "تم إصدار فاتورة #{number} وكسبت +{pts} نقطة!",
+  "@checkoutSuccessSubtitle": {
+    "placeholders": {
+      "number": { "type": "String" },
+      "pts": { "type": "int" }
+    }
+  },
+  "checkoutViewInvoice": "عرض الفاتورة",
+  "checkoutBackHome": "العودة للرئيسية",
+
+  "rewardsTitle": "المكافآت",
+  "rewardsPointsBalance": "رصيد النقاط",
+  "rewardsCashValue": "بقيمة {amount} ج.م",
+  "@rewardsCashValue": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "rewardsRateNote": "100 نقطة = 10 ج.م • بتتخصم تلقائياً في المتجر والدفع",
+  "rewardsPunchTitle": "5 غيارات زيت والسادس مجاناً",
+  "rewardsPunchProgress": "خلصت {done} من 5",
+  "@rewardsPunchProgress": {
+    "placeholders": {
+      "done": { "type": "int" }
+    }
+  },
+  "rewardsPunchFree": "مجاني",
+  "rewardsTabCoupons": "الكوبونات",
+  "rewardsTabRefer": "ادعُ صاحبك",
+  "rewardsTabHistory": "السجل",
+  "rewardsCouponsAvailable": "متاحة",
+  "rewardsCouponsUsed": "مستخدمة",
+  "rewardsCouponsExpired": "منتهية",
+  "rewardsCouponActive": "مفعّل في السلة",
+  "rewardsCouponSaved": "تم تفعيل كوبون {code} في السلة",
+  "@rewardsCouponSaved": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "rewardsCouponEmpty": "مفيش كوبونات في القسم ده",
+  "rewardsCouponErrNotFound": "الكود مش موجود. اتأكد من الحروف وجرب تاني.",
+  "rewardsCouponErrExpired": "الكوبون ده انتهت صلاحيته.",
+  "rewardsCouponErrUsed": "استخدمت الكوبون ده قبل كده.",
+  "rewardsCouponErrMin": "زوّد {amount} ج.م عشان توصل للحد الأدنى للكوبون.",
+  "@rewardsCouponErrMin": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "rewardsReferTitle": "ادعُ أصحابك واكسب +250 نقطة لكل واحد",
+  "rewardsReferCodeLabel": "كود الدعوة الخاص بيك",
+  "rewardsReferJoined": "{count} أصدقاء انضموا",
+  "@rewardsReferJoined": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "rewardsReferStep1": "ابعت الكود لصاحبك اللي عنده عربية",
+  "rewardsReferStep2": "صاحبك يزور مركز Boost Performance أو يطلب من المتجر",
+  "rewardsReferStep3": "إنتو الاتنين تكسبوا +250 نقطة فوراً",
+  "rewardsReferShareToast": "تم نسخ رابط الدعوة للمشاركة!",
+  "rewardsHistoryEmpty": "مفيش حركات نقاط لسه",
+
+  "invoicesTitle": "الفواتير",
+  "invoicesSearchHint": "ابحث برقم الفاتورة...",
+  "invoicesStatusPaid": "مدفوعة",
+  "invoicesStatusUnpaid": "غير مدفوعة",
+  "invoicesStatusRefunded": "مستردة",
+  "invoicesTypeService": "صيانة",
+  "invoicesTypeShop": "المتجر",
+  "invoicesEmptyTitle": "مفيش فواتير مطابقة",
+  "invoicesEmptyAction": "مسح البحث",
+  "invoicesDetailTitle": "تفاصيل الفاتورة",
+  "invoicesNumber": "رقم الفاتورة",
+  "invoicesDate": "التاريخ",
+  "invoicesCar": "العربية",
+  "invoicesItems": "البنود",
+  "invoicesVatLine": "ضريبة القيمة المضافة (14% شاملة)",
+  "invoicesDownloadPdf": "تحميل PDF",
+  "invoicesPdfToast": "تم حفظ الفاتورة بصيغة PDF (تجريبي)",
+  "invoicesShareToast": "ملخص الفاتورة جاهز للمشاركة (تجريبي)",
+
+  "documentsTitle": "المستندات",
+  "documentsAdd": "أضف مستند",
+  "documentsEdit": "تعديل المستند",
+  "documentsEmptyTitle": "احفظ ورق عربيتك عشان متنساش التجديد أبداً",
+  "documentsEmptyAction": "أضف مستند",
+  "documentsTypeNationalId": "البطاقة الشخصية",
+  "documentsTypeDrivingLicense": "رخصة القيادة",
+  "documentsTypeCarLicense": "رخصة العربية",
+  "documentsTypeInsurance": "وثيقة التأمين",
+  "documentsTypeOther": "أخرى",
+  "documentsStatusValid": "ساري",
+  "documentsStatusExpiringSoon": "قرب ينتهي",
+  "documentsStatusExpired": "منتهي",
+  "documentsNumber": "رقم المستند",
+  "documentsIssueDate": "تاريخ الإصدار",
+  "documentsExpiryDate": "تاريخ الانتهاء",
+  "documentsLinkedCar": "العربية المرتبطة",
+  "documentsPhoto": "صورة المستند (اختياري)",
+  "documentsPhotoAttach": "إرفاق صورة تجريبية",
+  "documentsPhotoAttached": "تم إرفاق الصورة",
+  "documentsReminders": "نبّهني قبل الانتهاء",
+  "documentsRemindDays": "قبلها بـ {days} يوم",
+  "@documentsRemindDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "documentsPrivacyNote": "بيانات تجريبية على جهازك فقط. بتتصفّر مع إعادة تشغيل التطبيق.",
+  "documentsExpiryBeforeIssue": "تاريخ الانتهاء لازم يكون بعد تاريخ الإصدار",
+
+  "newsTitle": "الأخبار",
+  "newsCatAll": "الكل",
+  "newsCatOffers": "عروض",
+  "newsCatTips": "نصائح",
+  "newsCatServiceCenter": "مركز الخدمة",
+  "newsFeatured": "مميز",
+  "newsBookmarked": "تم الحفظ في المفضلة",
+  "newsRemovedBookmark": "تم الإزالة من المفضلة",
+  "newsEmptyTitle": "مفيش مقالات في القسم ده",
+
+  "profileTitle": "حسابي",
+  "profileLanguage": "اللغة",
+  "profileArabic": "العربية",
+  "profileEnglish": "English",
+  "profileNotifications": "الإشعارات",
+  "profileNotifMaintenance": "تنبيهات الصيانة",
+  "profileNotifDocuments": "تنبيهات انتهاء المستندات",
+  "profileNotifOffers": "العروض والأخبار",
+  "profileQuickLinks": "السجلات والمعلومات",
+  "profileAbout": "عن Boost Performance",
+  "profileAboutDesc": "تطبيق Boost Performance لخدمة السيارات في مصر — لمتابعة الصيانة الدورية، قطع الغيار الأصلية، وحجز المواعيد بكل سهولة ووضوح."
+}

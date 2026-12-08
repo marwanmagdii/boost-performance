@@ -1,0 +1,468 @@
+{
+  "@@locale": "en",
+  "appName": "Boost Performance",
+  "currency": "EGP",
+  "navHome": "Home",
+  "navGarage": "Garage",
+  "navShop": "Shop",
+  "navRewards": "Rewards",
+  "navProfile": "Profile",
+
+  "commonSave": "Save",
+  "commonCancel": "Cancel",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonUndo": "Undo",
+  "commonDone": "Done",
+  "commonNext": "Next",
+  "commonBack": "Back",
+  "commonClose": "Close",
+  "commonApply": "Apply",
+  "commonCopy": "Copy",
+  "commonCopied": "Copied",
+  "commonShare": "Share",
+  "commonMore": "More",
+  "commonAll": "All",
+  "commonLoadMore": "Load more",
+  "commonKm": "km",
+  "commonDays": "days",
+  "commonPts": "pts",
+  "commonLater": "Later",
+  "commonRequired": "This field is required",
+  "commonStepOf": "Step {current} of {total}",
+  "@commonStepOf": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "commonDeletedUndo": "{item} removed",
+  "@commonDeletedUndo": {
+    "placeholders": {
+      "item": { "type": "String" }
+    }
+  },
+  "commonPriceEgp": "{amount} EGP",
+  "@commonPriceEgp": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "commonKmValue": "{value} km",
+  "@commonKmValue": {
+    "placeholders": {
+      "value": { "type": "String" }
+    }
+  },
+
+  "homeGreeting": "Hello, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeActiveCar": "Active car",
+  "homeNoCarTitle": "No cars in your garage yet",
+  "homeNoCarAction": "Add car",
+  "homeAlertsTitle": "Needs attention",
+  "homeNextServiceTitle": "Next service due",
+  "homeQuickActions": "Quick actions",
+  "homeOffersAndNews": "Offers & News",
+  "homeSeeAll": "See all",
+  "homeAllGood": "All maintenance is up to date",
+  "homeCompleteProfile": "Complete your profile",
+  "homeMissingDocPhoto": "{count} document missing a photo",
+  "@homeMissingDocPhoto": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "homeUnfinishedCheckout": "You have items waiting in checkout",
+  "homeResumeCheckout": "Resume",
+
+  "notificationsTitle": "Notifications",
+  "notificationsEmptyTitle": "You're all caught up",
+  "notificationsEmptyAction": "Back to Home",
+  "notificationsMarkAllRead": "Mark all read",
+  "notificationsClear": "Clear",
+
+  "garageTitle": "Garage",
+  "garageAddCar": "Add",
+  "garageMaxCarsReached": "Maximum of 5 cars reached",
+  "garageEmptyTitle": "Add your first car to track maintenance",
+  "garageEmptyAction": "Add car",
+  "garageOdometer": "Odometer",
+  "garageUpdateOdometer": "Update odometer",
+  "garageBookService": "Book service",
+  "garageAddPastService": "Add past service",
+  "garageAddMaintenanceItem": "Add custom item",
+  "garageMaintenanceTitle": "Maintenance schedule",
+  "garageStatusOk": "OK",
+  "garageStatusDueSoon": "Due soon",
+  "garageStatusOverdue": "Overdue",
+  "garageKmLeft": "{km} km left",
+  "@garageKmLeft": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageKmOver": "{km} km over",
+  "@garageKmOver": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageDaysLeft": "{days} days left",
+  "@garageDaysLeft": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "garageDaysOver": "{days} days over",
+  "@garageDaysOver": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "garageDueDate": "Due {date}",
+  "@garageDueDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "garageLastService": "Last service",
+  "garageInterval": "Interval",
+  "garageIntervalSpec": "Every {km} km or {months} months",
+  "@garageIntervalSpec": {
+    "placeholders": {
+      "km": { "type": "String" },
+      "months": { "type": "int" }
+    }
+  },
+  "garageMarkAsDone": "Mark as done",
+  "garageMarkedDoneToast": "{item} marked as done",
+  "@garageMarkedDoneToast": {
+    "placeholders": {
+      "item": { "type": "String" }
+    }
+  },
+  "garageOilPunchUnlocked": "Free oil change unlocked in Rewards!",
+  "garageOdometerCurrent": "Current reading: {km} km",
+  "@garageOdometerCurrent": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageOdometerHint": "Enter new reading (km)",
+  "garageOdometerLowerError": "New reading cannot be lower than {km} km",
+  "@garageOdometerLowerError": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "garageOdometerInvalidError": "Enter a valid odometer number",
+  "garageCorrectMistake": "Correct a mistake",
+  "garageConfirmCorrection": "Confirm lower reading",
+  "garageConfirmCorrectionDesc": "This will replace the current odometer reading with a lower value.",
+  "garageCarBrand": "Brand",
+  "garageCarModel": "Model",
+  "garageCarYear": "Year",
+  "garageCarPlate": "Plate number",
+  "garageCarColor": "Color",
+  "garageCarOdometer": "Current odometer (km)",
+  "garageAddCarTitle": "Add car",
+  "garageEditCarTitle": "Edit car",
+  "garageDeleteCar": "Remove car",
+  "garagePastServiceTitle": "Add past service",
+  "garagePastServiceType": "Service type",
+  "garagePastServiceDate": "Service date",
+  "garagePastServiceKm": "Odometer at service (km)",
+  "garagePastServiceCost": "Cost (EGP)",
+  "garagePastServiceSaved": "Service recorded and schedule reset",
+  "garageCustomItemTitle": "Add maintenance item",
+  "garageCustomItemName": "Item name",
+  "garageCustomItemIntervalKm": "Interval (km)",
+  "garageCustomItemIntervalMonths": "Interval (months)",
+  "garageContactTitle": "Boost Performance Service Center",
+  "garageContactAddress": "New Cairo, Fifth Settlement, Axis 90 North",
+  "garageContactHours": "Sat – Thu, 9:00 AM – 8:00 PM",
+  "garageContactWhatsapp": "WhatsApp",
+  "garageContactCall": "Call",
+  "garageContactWhatsappToast": "Opening WhatsApp chat with Boost Performance...",
+  "garageContactCallToast": "Calling Boost Performance hotline 19842...",
+
+  "bookTitle": "Book service",
+  "bookStepServices": "Choose services",
+  "bookStepDateTime": "Date & time",
+  "bookStepBranch": "Select branch",
+  "bookSelectAtLeastOne": "Select at least one service to continue",
+  "bookForCar": "For {car}",
+  "@bookForCar": {
+    "placeholders": {
+      "car": { "type": "String" }
+    }
+  },
+  "bookConfirm": "Confirm booking",
+  "bookConfirmedTitle": "Booking confirmed!",
+  "bookConfirmedSubtitle": "We'll be ready for your {car} at {branch}.",
+  "@bookConfirmedSubtitle": {
+    "placeholders": {
+      "car": { "type": "String" },
+      "branch": { "type": "String" }
+    }
+  },
+  "bookAddToReminders": "Add to reminders",
+  "bookAddedToReminders": "Added to your reminders",
+  "bookBackToGarage": "Back to Garage",
+  "bookCancelBooking": "Cancel booking",
+  "bookCancelledToast": "Booking cancelled",
+
+  "shopTitle": "Shop",
+  "shopHeadline": "Genuine parts & oils for Egyptian roads — guaranteed fit for your car.",
+  "shopSearchHint": "Search oils, filters, brakes...",
+  "shopCatAll": "All",
+  "shopCatOil": "Engine Oil",
+  "shopCatFilters": "Filters",
+  "shopCatBrakes": "Brakes",
+  "shopCatTires": "Tires",
+  "shopCatAccessories": "Accessories",
+  "shopFitsMyCar": "Fits my car",
+  "shopSoldOut": "Sold out",
+  "shopSaveAmount": "Save {amount} EGP",
+  "@shopSaveAmount": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "shopVatIncluded": "VAT included",
+  "shopKeySpecs": "Key specs",
+  "shopFullSpecs": "Full specifications",
+  "shopSelectVariant": "Select option",
+  "shopAddToCart": "Add to cart",
+  "shopNotifyMe": "Notify me when back",
+  "shopNotified": "We'll notify you when it's back",
+  "shopOrderAnyway": "Order anyway, ships later",
+  "shopSimilarProducts": "Similar products",
+  "shopAddedToCartTitle": "Added to cart",
+  "shopKeepShopping": "Keep shopping",
+  "shopGoToCheckout": "Checkout",
+  "shopViewCart": "View cart",
+  "shopEmptySearch": "No products match your search",
+  "shopClearFilters": "Clear filters",
+  "shopGalleryCounter": "{current} of {total}",
+  "@shopGalleryCounter": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "shopQtyLimitMessage": "Maximum {max} per order",
+  "@shopQtyLimitMessage": {
+    "placeholders": {
+      "max": { "type": "int" }
+    }
+  },
+
+  "cartTitle": "Cart",
+  "cartEmptyTitle": "Your cart is empty",
+  "cartEmptyAction": "Browse shop",
+  "cartFreeShippingProgress": "You're {amount} EGP away from free shipping",
+  "@cartFreeShippingProgress": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "cartFreeShippingUnlocked": "You unlocked free shipping!",
+  "cartSuggestedAddon": "Quick add-on",
+  "cartPromoHint": "Enter coupon code",
+  "cartCouponApplied": "Coupon {code} applied",
+  "@cartCouponApplied": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "cartUsePoints": "Use Boost Performance points",
+  "cartPointsDiscount": "{pts} pts (-{amount} EGP)",
+  "@cartPointsDiscount": {
+    "placeholders": {
+      "pts": { "type": "int" },
+      "amount": { "type": "String" }
+    }
+  },
+  "cartSubtotal": "Subtotal",
+  "cartDiscount": "Coupon discount",
+  "cartPointsUsed": "Points redeemed",
+  "cartShipping": "Shipping",
+  "cartShippingFree": "Free",
+  "cartVatIncludedNote": "Includes 14% VAT ({amount} EGP)",
+  "@cartVatIncludedNote": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "cartTotal": "Total",
+  "cartCheckout": "Proceed to checkout",
+
+  "checkoutTitle": "Checkout",
+  "checkoutStepContact": "Contact",
+  "checkoutStepDelivery": "Delivery",
+  "checkoutStepPayment": "Payment",
+  "checkoutName": "Full name",
+  "checkoutPhone": "Mobile number",
+  "checkoutPhoneInvalid": "Enter a valid Egyptian mobile number",
+  "checkoutCity": "Governorate / Area",
+  "checkoutAddress": "Street & building",
+  "checkoutBillingSame": "Billing address same as delivery",
+  "checkoutBillingAddress": "Billing address",
+  "checkoutPayCod": "Cash on delivery",
+  "checkoutPayCodSub": "Pay cash when your order arrives",
+  "checkoutPayCard": "Credit / Debit card",
+  "checkoutPayCardSub": "Visa or Mastercard (demo form)",
+  "checkoutPayWallet": "Mobile wallet",
+  "checkoutPayWalletSub": "Vodafone Cash / InstaPay (demo)",
+  "checkoutCardNumber": "Card number (demo)",
+  "checkoutCardExpiry": "MM/YY",
+  "checkoutCardCvv": "CVV",
+  "checkoutWalletNumber": "Wallet phone number",
+  "checkoutPayButton": "Pay {amount} EGP",
+  "@checkoutPayButton": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "checkoutSuccessTitle": "Order confirmed!",
+  "checkoutSuccessSubtitle": "Invoice #{number} created. You earned +{pts} pts!",
+  "@checkoutSuccessSubtitle": {
+    "placeholders": {
+      "number": { "type": "String" },
+      "pts": { "type": "int" }
+    }
+  },
+  "checkoutViewInvoice": "View invoice",
+  "checkoutBackHome": "Back to Home",
+
+  "rewardsTitle": "Rewards",
+  "rewardsPointsBalance": "Points balance",
+  "rewardsCashValue": "Worth {amount} EGP",
+  "@rewardsCashValue": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "rewardsRateNote": "100 pts = 10 EGP • Auto-applied at checkout and shop",
+  "rewardsPunchTitle": "5 oil changes, 1 free",
+  "rewardsPunchProgress": "{done} of 5 completed",
+  "@rewardsPunchProgress": {
+    "placeholders": {
+      "done": { "type": "int" }
+    }
+  },
+  "rewardsPunchFree": "FREE",
+  "rewardsTabCoupons": "Coupons",
+  "rewardsTabRefer": "Refer",
+  "rewardsTabHistory": "History",
+  "rewardsCouponsAvailable": "Available",
+  "rewardsCouponsUsed": "Used",
+  "rewardsCouponsExpired": "Expired",
+  "rewardsCouponActive": "Active in cart",
+  "rewardsCouponSaved": "Coupon {code} applied to your cart",
+  "@rewardsCouponSaved": {
+    "placeholders": {
+      "code": { "type": "String" }
+    }
+  },
+  "rewardsCouponEmpty": "No coupons in this tab",
+  "rewardsCouponErrNotFound": "Code not found. Check spelling and try again.",
+  "rewardsCouponErrExpired": "This coupon has expired.",
+  "rewardsCouponErrUsed": "You already used this coupon.",
+  "rewardsCouponErrMin": "Add {amount} EGP more to reach the minimum order.",
+  "@rewardsCouponErrMin": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "rewardsReferTitle": "Invite friends, earn +250 pts each",
+  "rewardsReferCodeLabel": "Your referral code",
+  "rewardsReferJoined": "{count} friends joined",
+  "@rewardsReferJoined": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "rewardsReferStep1": "Share your code with a car-owner friend",
+  "rewardsReferStep2": "Friend visits Boost Performance or orders from the shop",
+  "rewardsReferStep3": "Both of you get +250 pts instantly",
+  "rewardsReferShareToast": "Referral link copied to share!",
+  "rewardsHistoryEmpty": "No points activity yet",
+
+  "invoicesTitle": "Invoices",
+  "invoicesSearchHint": "Search by invoice number...",
+  "invoicesStatusPaid": "Paid",
+  "invoicesStatusUnpaid": "Unpaid",
+  "invoicesStatusRefunded": "Refunded",
+  "invoicesTypeService": "Service",
+  "invoicesTypeShop": "Shop",
+  "invoicesEmptyTitle": "No invoices found",
+  "invoicesEmptyAction": "Clear search",
+  "invoicesDetailTitle": "Invoice details",
+  "invoicesNumber": "Invoice #",
+  "invoicesDate": "Date",
+  "invoicesCar": "Vehicle",
+  "invoicesItems": "Items",
+  "invoicesVatLine": "VAT (14% included)",
+  "invoicesDownloadPdf": "Download PDF",
+  "invoicesPdfToast": "PDF invoice saved (demo)",
+  "invoicesShareToast": "Invoice summary ready to share (demo)",
+
+  "documentsTitle": "Documents",
+  "documentsAdd": "Add document",
+  "documentsEdit": "Edit document",
+  "documentsEmptyTitle": "Keep your car papers safe & never miss a renewal",
+  "documentsEmptyAction": "Add document",
+  "documentsTypeNationalId": "National ID",
+  "documentsTypeDrivingLicense": "Driving License",
+  "documentsTypeCarLicense": "Car License",
+  "documentsTypeInsurance": "Insurance",
+  "documentsTypeOther": "Other",
+  "documentsStatusValid": "Valid",
+  "documentsStatusExpiringSoon": "Expiring soon",
+  "documentsStatusExpired": "Expired",
+  "documentsNumber": "Document number",
+  "documentsIssueDate": "Issue date",
+  "documentsExpiryDate": "Expiry date",
+  "documentsLinkedCar": "Linked car",
+  "documentsPhoto": "Document photo (optional)",
+  "documentsPhotoAttach": "Attach placeholder photo",
+  "documentsPhotoAttached": "Photo attached",
+  "documentsReminders": "Remind me before expiry",
+  "documentsRemindDays": "{days} days before",
+  "@documentsRemindDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "documentsPrivacyNote": "Demo data on this device. It resets when the app restarts.",
+  "documentsExpiryBeforeIssue": "Expiry date must be after issue date",
+
+  "newsTitle": "News",
+  "newsCatAll": "All",
+  "newsCatOffers": "Offers",
+  "newsCatTips": "Tips",
+  "newsCatServiceCenter": "Service center",
+  "newsFeatured": "Featured",
+  "newsBookmarked": "Saved to bookmarks",
+  "newsRemovedBookmark": "Removed from bookmarks",
+  "newsEmptyTitle": "No articles in this category",
+
+  "profileTitle": "Profile",
+  "profileLanguage": "Language",
+  "profileArabic": "العربية",
+  "profileEnglish": "English",
+  "profileNotifications": "Notifications",
+  "profileNotifMaintenance": "Maintenance reminders",
+  "profileNotifDocuments": "Document expiry alerts",
+  "profileNotifOffers": "Offers & news",
+  "profileQuickLinks": "Records & Info",
+  "profileAbout": "About Boost Performance",
+  "profileAboutDesc": "Boost Performance is Egypt's modern car service center app for maintenance tracking, genuine parts, and transparent service booking."
+}

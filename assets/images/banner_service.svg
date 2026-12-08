@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="65%" stop-color="#140000"/>
+      <stop offset="100%" stop-color="#380000"/>
+    </linearGradient>
+    <linearGradient id="redGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1466B8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1466B8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2B8CE3" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg1)"/>
+  <circle cx="330" cy="95" r="95" fill="#1466B8" fill-opacity="0.16"/>
+  <path d="M210 132 L385 132" stroke="url(#redGlow)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M235 142 L370 142" stroke="#1466B8" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sleek car silhouette -->
+  <path d="M230 124 L245 96 Q256 76 286 72 L338 72 Q358 72 372 90 L388 106 Q394 112 392 124 Z" fill="#0C192C" stroke="#1466B8" stroke-width="2.2"/>
+  <path d="M262 94 L274 79 L330 79 L348 94 Z" fill="#1466B8" fill-opacity="0.25"/>
+  <circle cx="268" cy="124" r="15" fill="#000000" stroke="#1466B8" stroke-width="3"/>
+  <circle cx="268" cy="124" r="6" fill="#1466B8"/>
+  <circle cx="356" cy="124" r="15" fill="#000000" stroke="#1466B8" stroke-width="3"/>
+  <circle cx="356" cy="124" r="6" fill="#1466B8"/>
+  <!-- Headlight beam -->
+  <path d="M230 108 L195 102 L195 116 Z" fill="#2B8CE3" fill-opacity="0.45"/>
+</svg>

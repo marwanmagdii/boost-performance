@@ -1,0 +1,28 @@
+name: rw2ha
+description: RW2HA car service center prototype for car owners in Egypt (Arabic RTL & English LTR).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  go_router: ^14.6.2
+  provider: ^6.1.5+1
+  intl: any
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/
+    - assets/images/social/

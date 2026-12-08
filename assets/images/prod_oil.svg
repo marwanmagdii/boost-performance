@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <rect width="200" height="160" fill="#F6F5F3"/>
+  <ellipse cx="100" cy="140" rx="46" ry="8" fill="#000000" fill-opacity="0.09"/>
+  <!-- Motor oil jug -->
+  <path d="M68 38 L92 38 L92 26 L72 26 L72 38 Z" fill="#1466B8"/>
+  <path d="M64 42 L114 42 L136 62 L136 132 Q136 140 128 140 L68 140 Q60 140 60 132 L60 50 Q60 42 64 42 Z" fill="#111111"/>
+  <!-- Handle cutout -->
+  <path d="M112 58 L124 68 L124 94 L112 94 Z" fill="#F6F5F3" rx="4"/>
+  <!-- Label -->
+  <rect x="68" y="72" width="44" height="52" rx="6" fill="#FFFFFF"/>
+  <rect x="68" y="72" width="44" height="14" rx="4" fill="#1466B8"/>
+  <path d="M90 94 C90 94 100 106 100 112 C100 117 95.5 121 90 121 C84.5 121 80 117 80 112 C80 106 90 94 90 94 Z" fill="#1466B8"/>
+</svg>

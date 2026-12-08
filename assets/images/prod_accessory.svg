@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160">
+  <rect width="200" height="160" fill="#F4F5F7"/>
+  <ellipse cx="100" cy="138" rx="44" ry="7" fill="#000000" fill-opacity="0.08"/>
+  <!-- Digital inflator / car care accessory -->
+  <rect x="62" y="34" width="76" height="96" rx="14" fill="#111111"/>
+  <rect x="74" y="48" width="52" height="30" rx="6" fill="#1466B8"/>
+  <text x="100" y="68" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">34 PSI</text>
+  <circle cx="100" cy="102" r="14" fill="#27272A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="100" cy="102" r="5" fill="#1466B8"/>
+</svg>
