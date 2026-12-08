@@ -18,16 +18,15 @@ abstract final class AppPhotos {
     'assets/images/products/p_6.jpg',
   ];
 
-  static const List<String> news = [
-    'assets/images/products/p_5.jpg',
-    'https://brand.xpel.com/transform/1b66cc58-ca93-4e0c-8e00-219ac832898a/2020-Chevy-Corvette-C8-Full-Front-ULTIMATE-PLUS-PPF-4?io=transform:fill,width:1680,height:720&format=jpg&quality=80',
-    'https://cobrasport.com/cdn/shop/products/Quad-Exit-VW-Golf-GTI-Mk7-Rear-Diffuser-Panel.jpg?crop=center&height=640&v=1674829096&width=640',
-    'https://www.dasaita.com/cdn/shop/files/Dasaita_car_stereo.jpg?crop=center&height=1200&v=1752287796&width=1200',
-  ];
+  static const Map<String, String> newsById = {
+    'n_1': 'assets/images/products/p_5.jpg',
+    'n_2': 'https://brand.xpel.com/transform/1b66cc58-ca93-4e0c-8e00-219ac832898a/2020-Chevy-Corvette-C8-Full-Front-ULTIMATE-PLUS-PPF-4?io=transform:fill,width:1680,height:720&format=jpg&quality=80',
+    'n_3': 'https://cobrasport.com/cdn/shop/products/Quad-Exit-VW-Golf-GTI-Mk7-Rear-Diffuser-Panel.jpg?crop=center&height=640&v=1674829096&width=640',
+    'n_4': 'https://www.dasaita.com/cdn/shop/files/Dasaita_car_stereo.jpg?crop=center&height=1200&v=1752287796&width=1200',
+  };
 
   static String forNewsId(String id) {
-    final hash = id.codeUnits.fold<int>(0, (a, b) => a + b);
-    return news[hash % news.length];
+    return newsById[id] ?? 'assets/images/products/p_9.jpg';
   }
 
   static String forCouponCode(String code) {

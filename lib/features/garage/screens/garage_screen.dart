@@ -11,6 +11,9 @@ import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_input.dart';
 import '../../../core/widgets/app_toast.dart';
 import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/boost_contact_card.dart';
+import '../../../core/widgets/brand_icon.dart';
+import '../../../core/widgets/egypt_license_plate.dart';
 import '../../../core/widgets/empty_state.dart';
 import '../../../core/widgets/motion_widgets.dart';
 import '../../../data/models/app_models.dart';
@@ -174,10 +177,12 @@ class GarageScreen extends StatelessWidget {
                               color: AppColors.surfaceSubtle,
                               borderRadius: BorderRadius.circular(AppRadius.md),
                             ),
-                            child: const Icon(
-                              Icons.directions_car_rounded,
-                              color: AppColors.ink,
-                              size: AppIconSize.lg,
+                            child: Center(
+                              child: BrandIcon(
+                                brand: activeCar.brand,
+                                size: AppIconSize.lg,
+                                color: AppColors.ink,
+                              ),
                             ),
                           ),
                           const SizedBox(width: AppSpacing.headingToContent),
@@ -186,10 +191,20 @@ class GarageScreen extends StatelessWidget {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(activeCar.displayName, style: theme.textTheme.titleMedium),
-                                const SizedBox(height: AppSpacing.microGap),
-                                Text(
-                                  '${activeCar.plate} • ${activeCar.color.of(lang)}',
-                                  style: theme.textTheme.bodySmall,
+                                const SizedBox(height: AppSpacing.tinyGap),
+                                Row(
+                                  children: [
+                                    EgyptLicensePlate(plate: activeCar.plate, compact: true),
+                                    const SizedBox(width: AppSpacing.elementGap),
+                                    Flexible(
+                                      child: Text(
+                                        activeCar.color.of(lang),
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: theme.textTheme.bodySmall,
+                                      ),
+                                    ),
+                                  ],
                                 ),
                               ],
                             ),
@@ -282,52 +297,7 @@ class GarageScreen extends StatelessWidget {
                 const SizedBox(height: AppSpacing.sectionGap),
 
                 // Service Center Contact Card
-                AppCard(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(l10n.garageContactTitle, style: theme.textTheme.titleMedium),
-                      const SizedBox(height: AppSpacing.headingToContent),
-                      Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Icon(Icons.location_on_outlined, size: AppIconSize.sm, color: AppColors.textMuted),
-                          const SizedBox(width: AppSpacing.elementGap),
-                          Expanded(child: Text(l10n.garageContactAddress, style: theme.textTheme.bodyMedium)),
-                        ],
-                      ),
-                      const SizedBox(height: AppSpacing.tinyGap),
-                      Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Icon(Icons.access_time_rounded, size: AppIconSize.sm, color: AppColors.textMuted),
-                          const SizedBox(width: AppSpacing.elementGap),
-                          Expanded(child: Text(l10n.garageContactHours, style: theme.textTheme.bodySmall)),
-                        ],
-                      ),
-                      const SizedBox(height: AppSpacing.cardPadding),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: AppSecondaryButton(
-                              label: l10n.garageContactWhatsapp,
-                              icon: Icons.chat_bubble_outline_rounded,
-                              onPressed: () => AppToast.show(context, l10n.garageContactWhatsappToast),
-                            ),
-                          ),
-                          const SizedBox(width: AppSpacing.buttonGap),
-                          Expanded(
-                            child: AppSecondaryButton(
-                              label: l10n.garageContactCall,
-                              icon: Icons.phone_outlined,
-                              onPressed: () => AppToast.show(context, l10n.garageContactCallToast),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
-                ),
+                const BoostContactCard(),
               ],
             ),
     );

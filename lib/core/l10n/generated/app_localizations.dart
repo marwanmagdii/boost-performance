@@ -720,7 +720,7 @@ abstract class AppLocalizations {
   /// No description provided for @garageContactHours.
   ///
   /// In en, this message translates to:
-  /// **'Daily 11:00 AM – 10:00 PM • 01101179922 / 01101189922'**
+  /// **'Daily 11:00 AM – 10:00 PM'**
   String get garageContactHours;
 
   /// No description provided for @garageContactWhatsapp.

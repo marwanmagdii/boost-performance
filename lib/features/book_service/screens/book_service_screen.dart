@@ -11,6 +11,7 @@ import '../../../core/widgets/app_buttons.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_toast.dart';
 import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/brand_icon.dart';
 import '../../../core/widgets/empty_state.dart';
 import '../../../core/widgets/motion_widgets.dart';
 import '../../../core/widgets/status_chip.dart';
@@ -901,10 +902,12 @@ class _BookServiceScreenState extends State<BookServiceScreen> {
                             color: AppColors.primaryTint,
                             borderRadius: BorderRadius.circular(AppRadius.sm),
                           ),
-                          child: const Icon(
-                            Icons.directions_car_rounded,
-                            size: AppIconSize.sm,
-                            color: AppColors.primaryDark,
+                          child: Center(
+                            child: BrandIcon(
+                              brand: _customCarName ?? activeCar?.brand ?? '',
+                              size: AppIconSize.sm,
+                              color: AppColors.primaryDark,
+                            ),
                           ),
                         ),
                         const SizedBox(width: AppSpacing.headingToContent),

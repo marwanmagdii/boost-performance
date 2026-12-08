@@ -236,6 +236,11 @@ class AppState extends ChangeNotifier {
     return copy;
   }
 
+  int get favoriteCount => _favoriteProductIds.length;
+  int get availableCouponsCount =>
+      _coupons.where((c) => c.status == CouponStatus.available).length;
+  int get unpaidInvoicesCount =>
+      _invoices.where((i) => i.status == InvoiceStatus.unpaid).length;
   int get documentsMissingPhotoCount => _documents.where((d) => !d.hasPhoto).length;
 
   List<DocumentModel> get alertDocuments {
@@ -810,6 +815,37 @@ class AppState extends ChangeNotifier {
 
   void markProfileCompleted() {
     profileCompleted = true;
+    notifyListeners();
+  }
+
+  void updateProfile({
+    required String nameEn,
+    required String nameAr,
+    required String phone,
+  }) {
+    if (nameEn.trim().isNotEmpty) {
+      userName = nameEn.trim();
+      checkoutName = nameEn.trim();
+    }
+    if (nameAr.trim().isNotEmpty) {
+      userNameAr = nameAr.trim();
+    }
+    if (phone.trim().isNotEmpty) {
+      userPhone = phone.trim();
+      checkoutPhone = phone.trim();
+    }
+    profileCompleted = true;
+    notifyListeners();
+  }
+
+  void updateDeliveryDefaults({
+    required String city,
+    required String address,
+    required String paymentMethod,
+  }) {
+    if (city.trim().isNotEmpty) checkoutCity = city.trim();
+    if (address.trim().isNotEmpty) checkoutAddress = address.trim();
+    checkoutPaymentMethod = paymentMethod;
     notifyListeners();
   }
 }

@@ -347,7 +347,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get garageContactAddress => '17 Al-Maqrizi St., parallel to Khalifa Al-Maamoun, Heliopolis';
 
   @override
-  String get garageContactHours => 'Daily 11:00 AM – 10:00 PM • 01101179922 / 01101189922';
+  String get garageContactHours => 'Daily 11:00 AM – 10:00 PM';
 
   @override
   String get garageContactWhatsapp => 'WhatsApp';

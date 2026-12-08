@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
@@ -11,7 +12,9 @@ import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_input.dart';
 import '../../../core/widgets/app_toast.dart';
 import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/dynamic_button.dart';
 import '../../../core/widgets/motion_widgets.dart';
+import '../../../core/widgets/receipt_printer.dart';
 import '../../../data/models/app_models.dart';
 import '../../../data/state/app_state.dart';
 
@@ -40,6 +43,9 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
   InvoiceModel? _confirmedInvoice;
   int _earnedPoints = 0;
   bool _dismissedGuestPrompt = false;
+  ReceiptPrinterStage _printerStage = ReceiptPrinterStage.processing;
+  Timer? _printTimer1;
+  Timer? _printTimer2;
 
   @override
   void initState() {
@@ -58,6 +64,8 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
 
   @override
   void dispose() {
+    _printTimer1?.cancel();
+    _printTimer2?.cancel();
     _nameCtrl.dispose();
     _phoneCtrl.dispose();
     _cityCtrl.dispose();
@@ -82,6 +90,20 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     state.checkoutWalletPhone = _walletCtrl.text;
   }
 
+  void _startReceiptPrintSequence() {
+    _printTimer1?.cancel();
+    _printTimer2?.cancel();
+    setState(() => _printerStage = ReceiptPrinterStage.processing);
+    _printTimer1 = Timer(const Duration(milliseconds: 650), () {
+      if (!mounted) return;
+      setState(() => _printerStage = ReceiptPrinterStage.printing);
+    });
+    _printTimer2 = Timer(const Duration(milliseconds: 2450), () {
+      if (!mounted) return;
+      setState(() => _printerStage = ReceiptPrinterStage.complete);
+    });
+  }
+
   void _next(AppState state) {
     _syncDraft(state);
     if (!(_formKey.currentState?.validate() ?? false)) {
@@ -99,6 +121,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
         _confirmedInvoice = result.invoice;
         _earnedPoints = result.earnedPoints;
       });
+      _startReceiptPrintSequence();
     }
   }
 
@@ -139,7 +162,47 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
               textAlign: TextAlign.center,
               style: theme.textTheme.bodyLarge?.copyWith(color: AppColors.textMuted),
             ),
-            const SizedBox(height: AppSpacing.sectionGap),
+            const SizedBox(height: AppSpacing.cardPadding),
+            ReceiptPrinter(
+              stage: _printerStage,
+              header: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      isAr ? 'إيصال Boost Performance' : 'BOOST POS PRINTER',
+                      style: theme.textTheme.labelSmall?.copyWith(
+                        color: Colors.white70,
+                        letterSpacing: 1.0,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                  DynamicButton(
+                    height: 32,
+                    variant: DynamicButtonVariant.secondary,
+                    stateKey: _printerStage,
+                    icon: Icon(
+                      _printerStage == ReceiptPrinterStage.complete
+                          ? Icons.print_rounded
+                          : Icons.sync_rounded,
+                    ),
+                    label: switch (_printerStage) {
+                      ReceiptPrinterStage.processing => isAr ? 'معالجة...' : 'Working',
+                      ReceiptPrinterStage.printing => isAr ? 'طباعة...' : 'Printing',
+                      ReceiptPrinterStage.complete => isAr ? 'إعادة طباعة' : 'Reprint',
+                    },
+                    onPressed: _printerStage == ReceiptPrinterStage.complete
+                        ? _startReceiptPrintSequence
+                        : null,
+                  ),
+                ],
+              ),
+              paper: BoostReceiptPaper(
+                invoice: inv,
+                lang: Localizations.localeOf(context).languageCode,
+              ),
+            ),
+            const SizedBox(height: AppSpacing.cardPadding),
             AppCard(
               backgroundColor: AppColors.ink,
               borderColor: AppColors.ink,

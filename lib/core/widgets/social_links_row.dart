@@ -1,17 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import '../tokens/app_tokens.dart';
 import 'app_card.dart';
 import 'app_toast.dart';
 
-/// Social media & direct contact strip showing full, unboxed brand logos
-/// (WhatsApp green, Facebook, Instagram, TikTok, Google Maps).
+/// Social media & direct contact strip powered by Simple Icons SVGs
+/// (WhatsApp, Facebook, Instagram, TikTok, Google Maps) in brand-tinted badges.
 class SocialLinksRow extends StatelessWidget {
   const SocialLinksRow({super.key});
 
   static const _items = [
     (
       id: 'whatsapp',
-      asset: 'assets/images/social/whatsapp_green.png',
+      svg: 'assets/images/brands/whatsapp.svg',
+      color: Color(0xFF25D366),
+      bg: Color(0xFFE9FBF0),
       labelAr: 'واتساب',
       labelEn: 'WhatsApp',
       handle: '01101179922 / 01101189922',
@@ -19,7 +22,9 @@ class SocialLinksRow extends StatelessWidget {
     ),
     (
       id: 'facebook',
-      asset: 'assets/images/social/facebook.png',
+      svg: 'assets/images/brands/facebook.svg',
+      color: Color(0xFF1877F2),
+      bg: Color(0xFFEAF3FF),
       labelAr: 'فيسبوك',
       labelEn: 'Facebook',
       handle: 'fb.com/boost_performance11',
@@ -27,7 +32,9 @@ class SocialLinksRow extends StatelessWidget {
     ),
     (
       id: 'instagram',
-      asset: 'assets/images/social/instagram.png',
+      svg: 'assets/images/brands/instagram.svg',
+      color: Color(0xFFE4405F),
+      bg: Color(0xFFFDECEF),
       labelAr: 'إنستجرام',
       labelEn: 'Instagram',
       handle: '@boost_performance11',
@@ -35,7 +42,9 @@ class SocialLinksRow extends StatelessWidget {
     ),
     (
       id: 'tiktok',
-      asset: 'assets/images/social/tiktok.png',
+      svg: 'assets/images/brands/tiktok.svg',
+      color: Color(0xFF0C192C),
+      bg: Color(0xFFE8EEF5),
       labelAr: 'تيك توك',
       labelEn: 'TikTok',
       handle: '@boost_performance11',
@@ -43,7 +52,9 @@ class SocialLinksRow extends StatelessWidget {
     ),
     (
       id: 'maps',
-      asset: 'assets/images/social/google_maps.webp',
+      svg: 'assets/images/brands/googlemaps.svg',
+      color: Color(0xFF1466B8),
+      bg: Color(0xFFEBF4FC),
       labelAr: 'الموقع',
       labelEn: 'Maps',
       handle: '17 Al-Maqrizi St., Heliopolis',
@@ -85,12 +96,21 @@ class SocialLinksRow extends StatelessWidget {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        SizedBox(
+                        Container(
                           width: 44,
                           height: 44,
-                          child: Image.asset(
-                            item.asset,
-                            fit: BoxFit.contain,
+                          decoration: BoxDecoration(
+                            color: item.bg,
+                            shape: BoxShape.circle,
+                            border: Border.all(color: item.color.withOpacity(0.18)),
+                          ),
+                          child: Center(
+                            child: SvgPicture.asset(
+                              item.svg,
+                              width: 22,
+                              height: 22,
+                              colorFilter: ColorFilter.mode(item.color, BlendMode.srcIn),
+                            ),
                           ),
                         ),
                         const SizedBox(height: AppSpacing.tinyGap),

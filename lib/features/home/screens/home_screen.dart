@@ -12,6 +12,7 @@ import '../../../core/widgets/app_buttons.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_toast.dart';
 import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/boost_contact_card.dart';
 import '../../../core/widgets/network_photo.dart';
 import '../../../core/widgets/rw2ha_logo.dart';
 import '../../../core/widgets/section_header.dart';
@@ -415,85 +416,9 @@ class _HomeScreenState extends State<HomeScreen> {
             },
           ),
 
-          // 7. Boost Performance Service Center Contact Card (Address, Hours, WhatsApp, Call)
+          // 7. Boost Performance Service Center Contact Card
           const SizedBox(height: AppSpacing.cardPadding),
-          AppCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(l10n.garageContactTitle, style: theme.textTheme.titleMedium),
-                const SizedBox(height: AppSpacing.headingToContent),
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Icon(Icons.location_on_outlined, size: AppIconSize.sm, color: AppColors.textMuted),
-                    const SizedBox(width: AppSpacing.elementGap),
-                    Expanded(child: Text(l10n.garageContactAddress, style: theme.textTheme.bodyMedium)),
-                  ],
-                ),
-                const SizedBox(height: AppSpacing.tinyGap),
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Icon(Icons.access_time_rounded, size: AppIconSize.sm, color: AppColors.textMuted),
-                    const SizedBox(width: AppSpacing.elementGap),
-                    Expanded(child: Text(l10n.garageContactHours, style: theme.textTheme.bodySmall)),
-                  ],
-                ),
-                const SizedBox(height: AppSpacing.cardPadding),
-                Row(
-                  children: [
-                    Expanded(
-                      child: PressableScale(
-                        haptic: true,
-                        onTap: () => AppToast.show(
-                          context,
-                          l10n.garageContactWhatsappToast,
-                          tone: AppToastTone.success,
-                        ),
-                        child: Container(
-                          constraints: const BoxConstraints(minHeight: AppSpacing.minTapTarget),
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: AppSpacing.cardPadding,
-                            vertical: AppSpacing.listRowVertical,
-                          ),
-                          decoration: BoxDecoration(
-                            color: AppColors.surface,
-                            borderRadius: BorderRadius.circular(AppRadius.md),
-                            border: Border.all(color: AppColors.border, width: 1.2),
-                          ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Image.asset(
-                                'assets/images/social/whatsapp_green.png',
-                                width: 20,
-                                height: 20,
-                                fit: BoxFit.contain,
-                              ),
-                              const SizedBox(width: AppSpacing.elementGap),
-                              Text(
-                                l10n.garageContactWhatsapp,
-                                style: theme.textTheme.labelLarge,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: AppSpacing.buttonGap),
-                    Expanded(
-                      child: AppSecondaryButton(
-                        label: l10n.garageContactCall,
-                        icon: Icons.phone_outlined,
-                        onPressed: () => AppToast.show(context, l10n.garageContactCallToast),
-                      ),
-                    ),
-                  ],
-                ),
-              ],
-            ),
-          ),
+          const BoostContactCard(),
 
           // 8. Social Media Strip
           const SizedBox(height: AppSpacing.cardPadding),

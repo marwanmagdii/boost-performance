@@ -347,7 +347,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garageContactAddress => '17 شارع المقريزي، موازي للخليفة المأمون، مصر الجديدة';
 
   @override
-  String get garageContactHours => 'يومياً 11:00 ص – 10:00 م • 01101179922 / 01101189922';
+  String get garageContactHours => 'يومياً 11:00 ص – 10:00 م';
 
   @override
   String get garageContactWhatsapp => 'واتساب';
