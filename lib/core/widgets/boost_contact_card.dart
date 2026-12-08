@@ -4,6 +4,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import '../../core/l10n/generated/app_localizations.dart';
 import '../theme/app_theme.dart';
 import '../tokens/app_tokens.dart';
+import '../utils/external_launcher.dart';
 import 'app_bottom_sheet.dart';
 import 'app_buttons.dart';
 import 'app_card.dart';
@@ -172,11 +173,16 @@ void showBoostPhonePickerSheet(
                 onTap: () {
                   Clipboard.setData(ClipboardData(text: num));
                   Navigator.of(sheetCtx).pop();
+                  if (isWhatsapp) {
+                    launchWhatsAppChat(num);
+                  } else {
+                    launchPhoneDialer(num);
+                  }
                   AppToast.show(
                     context,
                     isWhatsapp
-                        ? (isAr ? 'فتح واتساب $num (تم نسخ الرقم)' : 'Opening WhatsApp $num (Copied)')
-                        : (isAr ? 'جاري الاتصال بـ $num (تم نسخ الرقم)' : 'Calling $num (Copied)'),
+                        ? (isAr ? 'فتح واتساب $num' : 'Opening WhatsApp $num')
+                        : (isAr ? 'جاري الاتصال بـ $num' : 'Calling $num'),
                     tone: isWhatsapp ? AppToastTone.success : AppToastTone.neutral,
                   );
                 },

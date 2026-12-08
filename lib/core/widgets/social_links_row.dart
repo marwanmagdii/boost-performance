@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../tokens/app_tokens.dart';
+import '../utils/external_launcher.dart';
 import 'app_card.dart';
 import 'app_toast.dart';
+import 'boost_contact_card.dart';
 
 /// Social media & direct contact strip powered by Simple Icons SVGs
 /// (WhatsApp, Facebook, Instagram, TikTok, Google Maps) in brand-tinted badges.
@@ -87,10 +89,22 @@ class SocialLinksRow extends StatelessWidget {
                   child: PressableScale(
                     haptic: true,
                     onTap: () {
+                      if (item.isWhatsapp) {
+                        showBoostPhonePickerSheet(context, isAr: isAr, isWhatsapp: true);
+                        return;
+                      }
+                      final url = switch (item.id) {
+                        'facebook' => 'https://www.facebook.com/search/top?q=boost_performance11',
+                        'instagram' => 'https://www.instagram.com/boost_performance11/',
+                        'tiktok' => 'https://www.tiktok.com/@boost_performance11',
+                        'maps' => 'https://www.google.com/maps/search/?api=1&query=17+Al-Maqrizi+St+Heliopolis+Cairo',
+                        _ => 'https://www.instagram.com/boost_performance11/',
+                      };
+                      launchExternalLink(url);
                       AppToast.show(
                         context,
                         isAr ? 'فتح $label • ${item.handle}' : 'Opening $label • ${item.handle}',
-                        tone: item.isWhatsapp ? AppToastTone.success : AppToastTone.neutral,
+                        tone: AppToastTone.neutral,
                       );
                     },
                     child: Column(

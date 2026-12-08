@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../../../core/l10n/generated/app_localizations.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/tokens/app_tokens.dart';
+import '../../../core/utils/external_launcher.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/widgets/app_bottom_sheet.dart';
 import '../../../core/widgets/app_buttons.dart';
@@ -952,11 +953,16 @@ class ProfileScreen extends StatelessWidget {
                   onTap: () {
                     Clipboard.setData(ClipboardData(text: num));
                     Navigator.of(sheetCtx).pop();
+                    if (isWhatsapp) {
+                      launchWhatsAppChat(num);
+                    } else {
+                      launchPhoneDialer(num);
+                    }
                     AppToast.show(
                       context,
                       isWhatsapp
-                          ? (isAr ? 'فتح واتساب $num (تم نسخ الرقم)' : 'Opening WhatsApp $num (Copied)')
-                          : (isAr ? 'جاري الاتصال بـ $num (تم نسخ الرقم)' : 'Calling $num (Copied)'),
+                          ? (isAr ? 'فتح واتساب $num' : 'Opening WhatsApp $num')
+                          : (isAr ? 'جاري الاتصال بـ $num' : 'Calling $num'),
                       tone: isWhatsapp ? AppToastTone.success : AppToastTone.neutral,
                     );
                   },

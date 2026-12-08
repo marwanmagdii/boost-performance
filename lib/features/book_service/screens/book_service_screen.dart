@@ -11,6 +11,7 @@ import '../../../core/widgets/app_buttons.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/app_toast.dart';
 import '../../../core/widgets/app_top_bar.dart';
+import '../../../core/widgets/boost_contact_card.dart';
 import '../../../core/widgets/brand_icon.dart';
 import '../../../core/widgets/empty_state.dart';
 import '../../../core/widgets/motion_widgets.dart';
@@ -684,7 +685,7 @@ class _BookServiceScreenState extends State<BookServiceScreen> {
                         child: AppSecondaryButton(
                           label: l10n.garageContactCall,
                           icon: Icons.phone_outlined,
-                          onPressed: () => AppToast.show(context, l10n.garageContactCallToast),
+                          onPressed: () => showBoostPhonePickerSheet(context, isAr: isAr, isWhatsapp: false),
                         ),
                       ),
                       const SizedBox(width: AppSpacing.buttonGap),
@@ -692,7 +693,7 @@ class _BookServiceScreenState extends State<BookServiceScreen> {
                         child: AppSecondaryButton(
                           label: l10n.garageContactWhatsapp,
                           icon: Icons.chat_bubble_outline_rounded,
-                          onPressed: () => AppToast.show(context, l10n.garageContactWhatsappToast),
+                          onPressed: () => showBoostPhonePickerSheet(context, isAr: isAr, isWhatsapp: true),
                         ),
                       ),
                     ],
