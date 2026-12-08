@@ -20,9 +20,9 @@ abstract final class AppPhotos {
 
   static const List<String> news = [
     'assets/images/products/p_5.jpg',
-    'assets/images/products/p_1.svg',
-    'assets/images/products/p_18.svg',
-    'assets/images/products/p_13.svg',
+    'https://brand.xpel.com/transform/1b66cc58-ca93-4e0c-8e00-219ac832898a/2020-Chevy-Corvette-C8-Full-Front-ULTIMATE-PLUS-PPF-4?io=transform:fill,width:1680,height:720&format=jpg&quality=80',
+    'https://cobrasport.com/cdn/shop/products/Quad-Exit-VW-Golf-GTI-Mk7-Rear-Diffuser-Panel.jpg?crop=center&height=640&v=1674829096&width=640',
+    'https://www.dasaita.com/cdn/shop/files/Dasaita_car_stereo.jpg?crop=center&height=1200&v=1752287796&width=1200',
   ];
 
   static String forNewsId(String id) {
