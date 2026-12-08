@@ -14,7 +14,7 @@ class SocialLinksRow extends StatelessWidget {
       asset: 'assets/images/social/whatsapp_green.png',
       labelAr: 'واتساب',
       labelEn: 'WhatsApp',
-      handle: '+20 100 452 8891',
+      handle: '01101179922 / 01101189922',
       isWhatsapp: true,
     ),
     (
@@ -22,7 +22,7 @@ class SocialLinksRow extends StatelessWidget {
       asset: 'assets/images/social/facebook.png',
       labelAr: 'فيسبوك',
       labelEn: 'Facebook',
-      handle: 'fb.com/boostperformance.eg',
+      handle: 'fb.com/boost_performance11',
       isWhatsapp: false,
     ),
     (
@@ -30,7 +30,7 @@ class SocialLinksRow extends StatelessWidget {
       asset: 'assets/images/social/instagram.png',
       labelAr: 'إنستجرام',
       labelEn: 'Instagram',
-      handle: '@boostperformance.eg',
+      handle: '@boost_performance11',
       isWhatsapp: false,
     ),
     (
@@ -38,7 +38,7 @@ class SocialLinksRow extends StatelessWidget {
       asset: 'assets/images/social/tiktok.png',
       labelAr: 'تيك توك',
       labelEn: 'TikTok',
-      handle: '@boostperformance.eg',
+      handle: '@boost_performance11',
       isWhatsapp: false,
     ),
     (
@@ -46,7 +46,7 @@ class SocialLinksRow extends StatelessWidget {
       asset: 'assets/images/social/google_maps.webp',
       labelAr: 'الموقع',
       labelEn: 'Maps',
-      handle: 'Boost Performance New Cairo',
+      handle: '17 Al-Maqrizi St., Heliopolis',
       isWhatsapp: false,
     ),
   ];

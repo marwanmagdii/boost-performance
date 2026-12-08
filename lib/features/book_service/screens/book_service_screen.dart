@@ -25,64 +25,65 @@ class BookServiceScreen extends StatefulWidget {
 
 class _BookServiceScreenState extends State<BookServiceScreen> {
   int _step = 0; // 0: Services, 1: Date/Time, 2: Branch, 3: Confirmed
-  final Set<String> _selectedServices = {'oil'};
+  final Set<String> _selectedServices = {'calipers'};
   DateTime _selectedDate = DateTime.now().add(const Duration(days: 1));
-  String _selectedSlot = '10:00 AM';
+  String _selectedSlot = '01:00 PM';
   int _selectedBranchIndex = 0;
   bool _addedToReminders = false;
   bool _dismissedGuestPrompt = false;
 
   static const _services = [
     (
-      id: 'oil',
-      title: LocalizedText(ar: 'تغيير زيت المحرك والفلتر', en: 'Engine Oil & Filter Change'),
+      id: 'calipers',
+      title: LocalizedText(ar: 'كاليبرات 3M العاكسة (AMG / Brembo / M / RS)', en: '3M Reflective Brake Calipers (AMG / Brembo / M / RS)'),
       duration: LocalizedText(ar: '45 دقيقة', en: '45 min'),
-      price: 1950,
+      price: 1200,
     ),
     (
-      id: 'brakes',
-      title: LocalizedText(ar: 'فحص وتغيير تيل الفرامل', en: 'Brake Pads Inspection & Swap'),
+      id: 'ppf',
+      title: LocalizedText(ar: 'أفلام حماية XPEL PPF ورابينج كامل أو سقف أسود', en: 'XPEL PPF Protection & Vinyl / Black Roof Wrap'),
+      duration: LocalizedText(ar: '3 ساعات', en: '3 hrs'),
+      price: 8500,
+    ),
+    (
+      id: 'ambient',
+      title: LocalizedText(ar: 'إضاءة محيطية GPNE Dynamic 64 لون + فتحات تيربين', en: 'GPNE 64-Color Ambient Lighting + Turbine Vents'),
+      duration: LocalizedText(ar: '90 دقيقة', en: '90 min'),
+      price: 4200,
+    ),
+    (
+      id: 'screens',
+      title: LocalizedText(ar: 'تركيب شاشة XMAX Android أو بوكس CarPlay لاسلكي', en: 'XMAX Android Screen or Wireless CarPlay Install'),
       duration: LocalizedText(ar: '60 دقيقة', en: '60 min'),
-      price: 1550,
+      price: 3000,
     ),
     (
-      id: 'ac',
-      title: LocalizedText(ar: 'تنظيف التكييف وفلتر الكابينة', en: 'AC Service & Cabin Filter'),
-      duration: LocalizedText(ar: '40 دقيقة', en: '40 min'),
-      price: 650,
+      id: 'bodykit',
+      title: LocalizedText(ar: 'قسم البودي كيت (خصم 30%) + شكمانات Valve-Tronic', en: 'Body Kits (30% Off) & Valve-Tronic Carbon Exhaust'),
+      duration: LocalizedText(ar: 'ساعتان', en: '2 hrs'),
+      price: 6500,
     ),
     (
-      id: 'tires',
-      title: LocalizedText(ar: 'تبديل وترصيص وضبط زوايا', en: 'Tire Rotation & Alignment'),
-      duration: LocalizedText(ar: '50 دقيقة', en: '50 min'),
-      price: 600,
-    ),
-    (
-      id: 'check',
-      title: LocalizedText(ar: 'فحص كمبيوتر 25 نقطة', en: '25-Point Diagnostic Check'),
+      id: 'led',
+      title: LocalizedText(ar: 'تركيب ليدات 130W (ضمان سنة) أو بطارية Mutlu / Varta', en: '130W LED Headlights (1-Yr Warranty) or Mutlu / Varta Battery'),
       duration: LocalizedText(ar: '30 دقيقة', en: '30 min'),
-      price: 350,
+      price: 2550,
     ),
   ];
 
-  static const _slots = ['09:30 AM', '10:00 AM', '11:30 AM', '01:00 PM', '03:00 PM', '05:00 PM'];
-  static const _unavailableSlots = {'09:30 AM', '01:00 PM'};
+  static const _slots = ['11:00 AM', '01:00 PM', '03:00 PM', '05:00 PM', '07:00 PM', '09:00 PM'];
+  static const _unavailableSlots = {'11:00 AM', '03:00 PM'};
 
   static const _branches = [
     (
-      name: LocalizedText(ar: 'فرع التجمع الخامس', en: 'New Cairo – Fifth Settlement'),
-      address: LocalizedText(ar: 'محور التسعين الشمالي، بجوار كايرو فيستيفال', en: 'Axis 90 North, near Cairo Festival City'),
-      distance: LocalizedText(ar: '4.2 كم • مفتوح الآن', en: '4.2 km • Open now'),
+      name: LocalizedText(ar: 'فرع مصر الجديدة – المقريزي', en: 'Heliopolis – Al-Maqrizi Branch'),
+      address: LocalizedText(ar: '17 شارع المقريزي، موازي للخليفة المأمون، مصر الجديدة • 01101179922', en: '17 Al-Maqrizi St., parallel to Khalifa Al-Maamoun, Heliopolis • 01101179922'),
+      distance: LocalizedText(ar: 'مصر الجديدة • مفتوح الآن', en: 'Heliopolis • Open now'),
     ),
     (
-      name: LocalizedText(ar: 'فرع المعادي', en: 'Maadi – Zahraa El Maadi'),
-      address: LocalizedText(ar: 'شارع الخمسين، أمام نادي وادي دجلة', en: '50th Street, across from Wadi Degla Club'),
-      distance: LocalizedText(ar: '8.7 كم • مفتوح الآن', en: '8.7 km • Open now'),
-    ),
-    (
-      name: LocalizedText(ar: 'فرع الشيخ زايد', en: 'Sheikh Zayed – Express Hub'),
-      address: LocalizedText(ar: 'محور 26 يوليو، بجوار أركان بلازا', en: '26th of July Corridor, near Arkan Plaza'),
-      distance: LocalizedText(ar: '18.5 كم • مفتوح الآن', en: '18.5 km • Open now'),
+      name: LocalizedText(ar: 'نقطة مدينة نصر – عباس العقاد', en: 'Nasr City – Abbas El-Akkad Point'),
+      address: LocalizedText(ar: 'منطقة عباس العقاد، مدينة نصر (تأكد من اللوكيشن على Maps) • 01101189922', en: 'Abbas El-Akkad, Nasr City (confirm pin on Maps) • 01101189922'),
+      distance: LocalizedText(ar: 'مدينة نصر • مفتوح الآن', en: 'Nasr City • Open now'),
     ),
   ];
 

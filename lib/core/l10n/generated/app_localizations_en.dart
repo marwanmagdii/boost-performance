@@ -341,13 +341,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get garageCustomItemIntervalMonths => 'Interval (months)';
 
   @override
-  String get garageContactTitle => 'Boost Performance Service Center';
+  String get garageContactTitle => 'Boost Performance (@boost_performance11)';
 
   @override
-  String get garageContactAddress => 'New Cairo, Fifth Settlement, Axis 90 North';
+  String get garageContactAddress => '17 Al-Maqrizi St., parallel to Khalifa Al-Maamoun, Heliopolis';
 
   @override
-  String get garageContactHours => 'Sat – Thu, 9:00 AM – 8:00 PM';
+  String get garageContactHours => 'Daily 11:00 AM – 10:00 PM • 01101179922 / 01101189922';
 
   @override
   String get garageContactWhatsapp => 'WhatsApp';
@@ -356,10 +356,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get garageContactCall => 'Call';
 
   @override
-  String get garageContactWhatsappToast => 'Opening WhatsApp chat with Boost Performance...';
+  String get garageContactWhatsappToast => 'Opening WhatsApp chat with Boost Performance (01101179922)...';
 
   @override
-  String get garageContactCallToast => 'Calling Boost Performance hotline 19842...';
+  String get garageContactCallToast => 'Calling Boost Performance 01101179922 / 01101189922...';
 
   @override
   String get bookTitle => 'Book service';
@@ -420,19 +420,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get shopCatAll => 'All';
 
   @override
-  String get shopCatOil => 'Engine Oil';
+  String get shopCatOil => 'PPF & Wrap';
 
   @override
-  String get shopCatFilters => 'Filters';
+  String get shopCatFilters => 'Ambient & LED';
 
   @override
-  String get shopCatBrakes => 'Brakes';
+  String get shopCatBrakes => '3M Calipers';
 
   @override
-  String get shopCatTires => 'Tires';
+  String get shopCatTires => 'Screens & CarPlay';
 
   @override
-  String get shopCatAccessories => 'Accessories';
+  String get shopCatAccessories => 'Body Kits & Power';
 
   @override
   String get shopFitsMyCar => 'Fits my car';
@@ -924,5 +924,5 @@ class AppLocalizationsEn extends AppLocalizations {
   String get profileAbout => 'About Boost Performance';
 
   @override
-  String get profileAboutDesc => 'Boost Performance is Egypt\'s modern car service center app for maintenance tracking, genuine parts, and transparent service booking.';
+  String get profileAboutDesc => 'Boost Performance (@boost_performance11) — Egypt\'s car styling & protection hub: 3M reflective brake calipers, XPEL PPF, vinyl wrapping, GPNE 64-color ambient lighting, XMAX screens, body kits, LEDs & batteries. Call 01101179922 / 01101189922.';
 }

@@ -74,8 +74,11 @@ class _RewardsScreenState extends State<RewardsScreen> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final lang = Localizations.localeOf(context).languageCode;
+    final isAr = lang == 'ar';
     final theme = Theme.of(context);
     final state = context.watch<AppState>();
+    const nextTierPoints = 2000;
+    final tierProgress = (state.pointsBalance / nextTierPoints).clamp(0.0, 1.0);
 
     return AutoHideTopBarScaffold(
       topBarBuilder: (context, isScrolled) => AppTopBar(
@@ -92,64 +95,168 @@ class _RewardsScreenState extends State<RewardsScreen> {
           AppSpacing.sectionGap,
         ),
         children: [
-          // Digital Loyalty Card (calibrated midnight-navy to performance-cobalt gradient)
-          ClipRRect(
-            borderRadius: BorderRadius.circular(AppRadius.xl),
-            child: Container(
-              padding: const EdgeInsetsDirectional.all(AppSpacing.outerPadding),
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: AlignmentDirectional.topStart,
-                  end: AlignmentDirectional.bottomEnd,
-                  colors: [AppColors.inkOf(context), const Color(0xFF102A4C), AppColors.primaryDark],
-                ),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+          // Boost Club VIP Membership Pass
+          Container(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppRadius.xl),
+              boxShadow: AppShadows.elevated,
+            ),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(AppRadius.xl),
+              child: Stack(
                 children: [
-                  Row(
-                    children: [
-                      const Rw2haLogo(size: 32),
-                      const SizedBox(width: AppSpacing.headingToContent),
-                      Expanded(
-                        child: Text(
-                          l10n.rewardsPointsBalance,
-                          style: theme.textTheme.bodyMedium?.copyWith(color: Colors.white70),
-                        ),
+                  Container(
+                    padding: const EdgeInsetsDirectional.all(AppSpacing.outerPadding),
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: AlignmentDirectional.topStart,
+                        end: AlignmentDirectional.bottomEnd,
+                        colors: [
+                          AppColors.inkOf(context),
+                          const Color(0xFF102A4C),
+                          AppColors.primaryDark,
+                        ],
                       ),
-                      Container(
-                        padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: AppSpacing.headingToContent,
-                          vertical: AppSpacing.microGap,
-                        ),
-                        decoration: BoxDecoration(
-                          color: Colors.white.withOpacity(0.16),
-                          borderRadius: BorderRadius.circular(AppRadius.pill),
-                        ),
-                        child: Text(
-                          l10n.rewardsCashValue(AppFormatters.number(state.pointsCashValueEgp)),
-                          style: AppTheme.tabular(
-                            theme.textTheme.labelSmall?.copyWith(
-                              color: Colors.white,
-                              fontWeight: FontWeight.w700,
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            const Rw2haLogo(size: 36),
+                            const SizedBox(width: AppSpacing.headingToContent),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    isAr ? 'عضوية Boost Club' : 'Boost Club Pass',
+                                    style: theme.textTheme.titleSmall?.copyWith(
+                                      color: Colors.white,
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
+                                  Text(
+                                    '@boost_performance11',
+                                    style: theme.textTheme.bodySmall?.copyWith(
+                                      color: Colors.white.withOpacity(0.72),
+                                      fontSize: 11,
+                                    ),
+                                  ),
+                                ],
+                              ),
                             ),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                              decoration: BoxDecoration(
+                                color: AppPrimitives.turboRed500,
+                                borderRadius: BorderRadius.circular(AppRadius.pill),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  const Icon(Icons.bolt_rounded, size: 13, color: Colors.white),
+                                  const SizedBox(width: 3),
+                                  Text(
+                                    isAr ? 'عضو تيربو' : 'TURBO VIP',
+                                    style: theme.textTheme.labelSmall?.copyWith(
+                                      color: Colors.white,
+                                      fontWeight: FontWeight.w800,
+                                      fontSize: 10,
+                                      letterSpacing: 0.5,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: AppSpacing.sectionGap),
+                        Row(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    l10n.rewardsPointsBalance,
+                                    style: theme.textTheme.bodySmall?.copyWith(
+                                      color: Colors.white.withOpacity(0.74),
+                                    ),
+                                  ),
+                                  const SizedBox(height: 2),
+                                  AnimatedCountText(
+                                    value: state.pointsBalance,
+                                    formatter: (v) => '${AppFormatters.number(v)} ${l10n.commonPts}',
+                                    style: AppTheme.tabular(
+                                      theme.textTheme.displaySmall?.copyWith(
+                                        color: Colors.white,
+                                        fontSize: 28,
+                                        fontWeight: FontWeight.w800,
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withOpacity(0.14),
+                                borderRadius: BorderRadius.circular(AppRadius.md),
+                                border: Border.all(color: Colors.white.withOpacity(0.18)),
+                              ),
+                              child: Text(
+                                l10n.rewardsCashValue(AppFormatters.number(state.pointsCashValueEgp)),
+                                style: AppTheme.tabular(
+                                  theme.textTheme.labelMedium?.copyWith(
+                                    color: Colors.white,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: AppSpacing.cardPadding),
+                        // Next perk progress
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(AppRadius.pill),
+                          child: LinearProgressIndicator(
+                            value: tierProgress,
+                            minHeight: 6,
+                            backgroundColor: Colors.white.withOpacity(0.16),
+                            valueColor: const AlwaysStoppedAnimation<Color>(Colors.white),
                           ),
                         ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: AppSpacing.cardPadding),
-                  AnimatedCountText(
-                    value: state.pointsBalance,
-                    formatter: (v) => '${AppFormatters.number(v)} ${l10n.commonPts}',
-                    style: AppTheme.tabular(
-                      theme.textTheme.displaySmall?.copyWith(color: Colors.white),
+                        const SizedBox(height: AppSpacing.elementGap),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                l10n.rewardsRateNote,
+                                style: theme.textTheme.bodySmall?.copyWith(
+                                  color: Colors.white.withOpacity(0.74),
+                                  fontSize: 11,
+                                ),
+                              ),
+                            ),
+                            Text(
+                              isAr
+                                  ? '${AppFormatters.number(state.pointsBalance)} / ${AppFormatters.number(nextTierPoints)}'
+                                  : '${AppFormatters.number(state.pointsBalance)} / ${AppFormatters.number(nextTierPoints)} pts',
+                              style: AppTheme.tabular(
+                                theme.textTheme.labelSmall?.copyWith(
+                                  color: Colors.white.withOpacity(0.9),
+                                  fontSize: 11,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
                     ),
-                  ),
-                  const SizedBox(height: AppSpacing.tinyGap),
-                  Text(
-                    l10n.rewardsRateNote,
-                    style: theme.textTheme.bodySmall?.copyWith(color: Colors.white70),
                   ),
                 ],
               ),
@@ -158,8 +265,8 @@ class _RewardsScreenState extends State<RewardsScreen> {
 
           const SizedBox(height: AppSpacing.cardPadding),
 
-          // Oil Change Punch Card (5 oil changes -> 1 FREE)
-          _OilPunchCard(doneCount: state.oilPunchCount),
+          // Boost Styling Punch Card (4 installs -> 5th FREE Wash + Photoshoot + Air Freshener)
+          _BoostStylingPunchCard(doneCount: state.oilPunchCount),
 
           const SizedBox(height: AppSpacing.sectionGap),
 
@@ -494,7 +601,7 @@ class _SegmentTab extends StatelessWidget {
           duration: disableAnimations ? Duration.zero : AppDurations.small,
           constraints: const BoxConstraints(minHeight: 44),
           decoration: BoxDecoration(
-            color: selected ? AppColors.ink : Colors.transparent,
+            color: selected ? AppColors.inkOf(context) : Colors.transparent,
             borderRadius: BorderRadius.circular(AppRadius.sm),
           ),
           child: Center(
@@ -513,16 +620,16 @@ class _SegmentTab extends StatelessWidget {
   }
 }
 
-class _OilPunchCard extends StatefulWidget {
-  const _OilPunchCard({required this.doneCount});
+class _BoostStylingPunchCard extends StatefulWidget {
+  const _BoostStylingPunchCard({required this.doneCount});
 
   final int doneCount;
 
   @override
-  State<_OilPunchCard> createState() => _OilPunchCardState();
+  State<_BoostStylingPunchCard> createState() => _BoostStylingPunchCardState();
 }
 
-class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderStateMixin {
+class _BoostStylingPunchCardState extends State<_BoostStylingPunchCard> with SingleTickerProviderStateMixin {
   late final AnimationController _popController;
 
   @override
@@ -535,7 +642,7 @@ class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderS
   }
 
   @override
-  void didUpdateWidget(covariant _OilPunchCard oldWidget) {
+  void didUpdateWidget(covariant _BoostStylingPunchCard oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.doneCount != widget.doneCount && !MediaQuery.disableAnimationsOf(context)) {
       _popController.forward(from: 0);
@@ -551,6 +658,7 @@ class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderS
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final isAr = Localizations.localeOf(context).languageCode == 'ar';
     final theme = Theme.of(context);
     final disableAnimations = MediaQuery.disableAnimationsOf(context);
     final done = widget.doneCount.clamp(0, 5);
@@ -561,10 +669,40 @@ class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderS
         children: [
           Row(
             children: [
-              Expanded(child: Text(l10n.rewardsPunchTitle, style: theme.textTheme.titleSmall)),
-              Text(
-                l10n.rewardsPunchProgress(done),
-                style: AppTheme.tabular(theme.textTheme.bodySmall),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      isAr ? 'مكافأة تجهيز Boost' : 'Boost Styling Streak',
+                      style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      isAr
+                          ? '4 زيارات تجهيز والخامسة غسيل وسيشن تصوير ومعطر مجاناً'
+                          : '4 styling installs → 5th FREE wash, pro photoshoot & freshener',
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: AppSpacing.elementGap),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                decoration: BoxDecoration(
+                  color: AppColors.primaryTint,
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
+                ),
+                child: Text(
+                  '$done / 5',
+                  style: AppTheme.tabular(
+                    theme.textTheme.labelSmall?.copyWith(
+                      color: AppColors.primaryDark,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ),
               ),
             ],
           ),
@@ -583,10 +721,12 @@ class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderS
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   color: filled
-                      ? AppColors.primary
-                      : (isFreeSlot ? AppColors.primaryTint : AppColors.surfaceSubtle),
+                      ? AppColors.primaryOf(context)
+                      : (isFreeSlot ? AppPrimitives.turboRed50 : AppColors.surfaceSubtle),
                   border: Border.all(
-                    color: filled || isFreeSlot ? AppColors.primary : AppColors.border,
+                    color: filled
+                        ? AppColors.primaryOf(context)
+                        : (isFreeSlot ? AppPrimitives.turboRed500 : AppColors.border),
                     width: isFreeSlot ? 1.5 : 1,
                   ),
                 ),
@@ -595,13 +735,13 @@ class _OilPunchCardState extends State<_OilPunchCard> with SingleTickerProviderS
                       ? Text(
                           l10n.rewardsPunchFree,
                           style: theme.textTheme.bodySmall?.copyWith(
-                            color: filled ? Colors.white : AppColors.primaryDark,
-                            fontWeight: FontWeight.w700,
+                            color: filled ? Colors.white : AppPrimitives.turboRed500,
+                            fontWeight: FontWeight.w800,
                             fontSize: 10,
                           ),
                         )
                       : Icon(
-                          filled ? Icons.check_rounded : Icons.oil_barrel_outlined,
+                          filled ? Icons.check_rounded : Icons.auto_awesome_rounded,
                           size: AppIconSize.md,
                           color: filled ? Colors.white : AppColors.textMuted,
                         ),

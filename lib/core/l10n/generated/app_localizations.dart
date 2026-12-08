@@ -708,19 +708,19 @@ abstract class AppLocalizations {
   /// No description provided for @garageContactTitle.
   ///
   /// In en, this message translates to:
-  /// **'Boost Performance Service Center'**
+  /// **'Boost Performance (@boost_performance11)'**
   String get garageContactTitle;
 
   /// No description provided for @garageContactAddress.
   ///
   /// In en, this message translates to:
-  /// **'New Cairo, Fifth Settlement, Axis 90 North'**
+  /// **'17 Al-Maqrizi St., parallel to Khalifa Al-Maamoun, Heliopolis'**
   String get garageContactAddress;
 
   /// No description provided for @garageContactHours.
   ///
   /// In en, this message translates to:
-  /// **'Sat – Thu, 9:00 AM – 8:00 PM'**
+  /// **'Daily 11:00 AM – 10:00 PM • 01101179922 / 01101189922'**
   String get garageContactHours;
 
   /// No description provided for @garageContactWhatsapp.
@@ -738,13 +738,13 @@ abstract class AppLocalizations {
   /// No description provided for @garageContactWhatsappToast.
   ///
   /// In en, this message translates to:
-  /// **'Opening WhatsApp chat with Boost Performance...'**
+  /// **'Opening WhatsApp chat with Boost Performance (01101179922)...'**
   String get garageContactWhatsappToast;
 
   /// No description provided for @garageContactCallToast.
   ///
   /// In en, this message translates to:
-  /// **'Calling Boost Performance hotline 19842...'**
+  /// **'Calling Boost Performance 01101179922 / 01101189922...'**
   String get garageContactCallToast;
 
   /// No description provided for @bookTitle.
@@ -858,31 +858,31 @@ abstract class AppLocalizations {
   /// No description provided for @shopCatOil.
   ///
   /// In en, this message translates to:
-  /// **'Engine Oil'**
+  /// **'PPF & Wrap'**
   String get shopCatOil;
 
   /// No description provided for @shopCatFilters.
   ///
   /// In en, this message translates to:
-  /// **'Filters'**
+  /// **'Ambient & LED'**
   String get shopCatFilters;
 
   /// No description provided for @shopCatBrakes.
   ///
   /// In en, this message translates to:
-  /// **'Brakes'**
+  /// **'3M Calipers'**
   String get shopCatBrakes;
 
   /// No description provided for @shopCatTires.
   ///
   /// In en, this message translates to:
-  /// **'Tires'**
+  /// **'Screens & CarPlay'**
   String get shopCatTires;
 
   /// No description provided for @shopCatAccessories.
   ///
   /// In en, this message translates to:
-  /// **'Accessories'**
+  /// **'Body Kits & Power'**
   String get shopCatAccessories;
 
   /// No description provided for @shopFitsMyCar.
@@ -1806,7 +1806,7 @@ abstract class AppLocalizations {
   /// No description provided for @profileAboutDesc.
   ///
   /// In en, this message translates to:
-  /// **'Boost Performance is Egypt\'s modern car service center app for maintenance tracking, genuine parts, and transparent service booking.'**
+  /// **'Boost Performance (@boost_performance11) — Egypt\'s car styling & protection hub: 3M reflective brake calipers, XPEL PPF, vinyl wrapping, GPNE 64-color ambient lighting, XMAX screens, body kits, LEDs & batteries. Call 01101179922 / 01101189922.'**
   String get profileAboutDesc;
 }
 

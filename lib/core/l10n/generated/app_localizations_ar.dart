@@ -341,13 +341,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garageCustomItemIntervalMonths => 'كل كام شهر';
 
   @override
-  String get garageContactTitle => 'مركز خدمة Boost Performance';
+  String get garageContactTitle => 'Boost Performance (@boost_performance11)';
 
   @override
-  String get garageContactAddress => 'القاهرة الجديدة، التجمع الخامس، محور التسعين الشمالي';
+  String get garageContactAddress => '17 شارع المقريزي، موازي للخليفة المأمون، مصر الجديدة';
 
   @override
-  String get garageContactHours => 'السبت – الخميس، 9:00 ص – 8:00 م';
+  String get garageContactHours => 'يومياً 11:00 ص – 10:00 م • 01101179922 / 01101189922';
 
   @override
   String get garageContactWhatsapp => 'واتساب';
@@ -356,10 +356,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garageContactCall => 'اتصال';
 
   @override
-  String get garageContactWhatsappToast => 'جاري فتح محادثة واتساب مع Boost Performance...';
+  String get garageContactWhatsappToast => 'جاري فتح محادثة واتساب مع Boost Performance (01101179922)...';
 
   @override
-  String get garageContactCallToast => 'جاري الاتصال بالخط الساخن 19842...';
+  String get garageContactCallToast => 'جاري الاتصال بـ 01101179922 / 01101189922...';
 
   @override
   String get bookTitle => 'احجز خدمة';
@@ -420,19 +420,19 @@ class AppLocalizationsAr extends AppLocalizations {
   String get shopCatAll => 'الكل';
 
   @override
-  String get shopCatOil => 'زيوت المحرك';
+  String get shopCatOil => 'حماية ورابينج';
 
   @override
-  String get shopCatFilters => 'فلاتر';
+  String get shopCatFilters => 'إضاءة وليدات';
 
   @override
-  String get shopCatBrakes => 'فرامل';
+  String get shopCatBrakes => 'كاليبرات 3M';
 
   @override
-  String get shopCatTires => 'كاوتش';
+  String get shopCatTires => 'شاشات وكاربلاي';
 
   @override
-  String get shopCatAccessories => 'إكسسوارات';
+  String get shopCatAccessories => 'بودي كيت وبطاريات';
 
   @override
   String get shopFitsMyCar => 'مناسب لعربيتي';
@@ -924,5 +924,5 @@ class AppLocalizationsAr extends AppLocalizations {
   String get profileAbout => 'عن Boost Performance';
 
   @override
-  String get profileAboutDesc => 'تطبيق Boost Performance لخدمة السيارات في مصر — لمتابعة الصيانة الدورية، قطع الغيار الأصلية، وحجز المواعيد بكل سهولة ووضوح.';
+  String get profileAboutDesc => 'Boost Performance (@boost_performance11) — مركز حماية وتعديل السيارات في مصر: كاليبرات 3M العاكسة، أفلام حماية XPEL، رابينج، إضاءة محيطية GPNE، شاشات XMAX، بودي كيت، ليدات 130W وبطاريات. للحجز: 01101179922 / 01101189922.';
 }
