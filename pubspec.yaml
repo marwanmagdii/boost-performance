@@ -25,4 +25,5 @@ flutter:
   generate: true
   assets:
     - assets/images/
+    - assets/images/products/
     - assets/images/social/

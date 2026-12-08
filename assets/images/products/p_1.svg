@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C192C"/>
+      <stop offset="100%" stop-color="#163254"/>
+    </linearGradient>
+    <linearGradient id="film" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- Car hood contour -->
+  <path d="M55 215 Q115 110 200 102 Q285 110 345 215 Z" fill="#F3F6FA" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M120 128 Q200 116 280 128" fill="none" stroke="#94A3B8" stroke-width="2" stroke-opacity="0.5"/>
+  <!-- Clear XPEL PPF protective film peeling cleanly across hood -->
+  <path d="M95 190 Q150 96 245 86 L310 175 Q225 182 130 218 Z" fill="url(#film)" stroke="#93C5FD" stroke-width="2"/>
+  <!-- Glossy self-healing highlight -->
+  <path d="M135 150 L225 115" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M165 170 L240 140" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.45"/>
+  <!-- Shield emblem -->
+  <g transform="translate(290,46)">
+    <path d="M30 0 L56 10 V32 C56 48 44 60 30 66 C16 60 4 48 4 32 V10 Z" fill="#1466B8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M19 33 L27 41 L42 25" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Label pill -->
+  <rect x="28" y="238" width="144" height="34" rx="17" fill="#1466B8"/>
+  <text x="100" y="260" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800" letter-spacing="1">XPEL PPF</text>
+</svg>

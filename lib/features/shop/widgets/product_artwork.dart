@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import '../../../core/tokens/app_tokens.dart';
-import '../../../core/widgets/network_photo.dart';
 import '../../../data/models/app_models.dart';
 
-/// Product visual using real automotive photography mapped by category & product ID.
+/// 100% local product artwork mapped 1:1 to each Boost Performance product ID
+/// (studio photos + bespoke local SVGs, zero backend or external network dependency).
 class ProductArtwork extends StatelessWidget {
   const ProductArtwork({
     super.key,
@@ -20,26 +21,55 @@ class ProductArtwork extends StatelessWidget {
   final int galleryIndex;
   final String? heroTag;
 
-  String _photoUrlFor(ProductModel p, int offset) {
-    return AppPhotos.forProduct(p.id, offset);
-  }
+  static const Map<String, String> _localAssetByProductId = {
+    'p_1': 'assets/images/products/p_1.svg',
+    'p_2': 'assets/images/products/p_2.svg',
+    'p_5': 'assets/images/products/p_5.jpg',
+    'p_6': 'assets/images/products/p_6.jpg',
+    'p_9': 'assets/images/products/p_9.jpg',
+    'p_10': 'assets/images/products/p_10.jpg',
+    'p_13': 'assets/images/products/p_13.svg',
+    'p_14': 'assets/images/products/p_14.svg',
+    'p_17': 'assets/images/products/p_17.jpg',
+    'p_18': 'assets/images/products/p_18.svg',
+    'p_19': 'assets/images/products/p_19.svg',
+    'p_20': 'assets/images/products/p_20.svg',
+  };
 
   @override
   Widget build(BuildContext context) {
-    final url = _photoUrlFor(product, galleryIndex);
+    final assetPath = _localAssetByProductId[product.id] ?? 'assets/images/products/p_9.jpg';
+    final isSvg = assetPath.endsWith('.svg');
+
+    final Widget media = isSvg
+        ? SvgPicture.asset(
+            assetPath,
+            width: double.infinity,
+            height: height,
+            fit: BoxFit.cover,
+          )
+        : Image.asset(
+            assetPath,
+            width: double.infinity,
+            height: height,
+            fit: BoxFit.cover,
+            filterQuality: FilterQuality.medium,
+            errorBuilder: (_, __, ___) => Container(
+              width: double.infinity,
+              height: height,
+              color: AppColors.inkElevated,
+              child: Center(
+                child: Icon(product.icon, color: Colors.white54, size: AppIconSize.xl),
+              ),
+            ),
+          );
 
     final tile = ClipRRect(
       borderRadius: BorderRadius.circular(radius),
       child: SizedBox(
         height: height,
         width: double.infinity,
-        child: NetworkPhoto(
-          url: url,
-          height: height,
-          width: double.infinity,
-          fallbackColor: AppColors.inkElevated,
-          fallbackIcon: product.icon,
-        ),
+        child: media,
       ),
     );
 
