@@ -289,7 +289,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                         : Icons.favorite_border_rounded,
                                     size: AppIconSize.sm,
                                     color: state.isFavorite(product.id)
-                                        ? AppColors.primary
+                                        ? AppPrimitives.turboRed500
                                         : AppColors.ink,
                                   ),
                                 ),

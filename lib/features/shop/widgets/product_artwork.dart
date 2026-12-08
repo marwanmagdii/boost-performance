@@ -21,15 +21,7 @@ class ProductArtwork extends StatelessWidget {
   final String? heroTag;
 
   String _photoUrlFor(ProductModel p, int offset) {
-    final pool = switch (p.category) {
-      ProductCategory.oil => AppPhotos.oil,
-      ProductCategory.filters => AppPhotos.filters,
-      ProductCategory.brakes => AppPhotos.brakes,
-      ProductCategory.tires => AppPhotos.tires,
-      ProductCategory.accessories => AppPhotos.accessories,
-    };
-    final hash = p.id.codeUnits.fold<int>(0, (a, b) => a + b);
-    return pool[(hash + offset) % pool.length];
+    return AppPhotos.forProduct(p.id, offset);
   }
 
   @override

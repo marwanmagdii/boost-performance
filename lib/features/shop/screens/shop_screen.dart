@@ -533,7 +533,7 @@ class _ProductGridCard extends StatelessWidget {
                     child: Icon(
                       isFavorite ? Icons.favorite_rounded : Icons.favorite_border_rounded,
                       size: AppIconSize.sm,
-                      color: isFavorite ? AppColors.primary : AppColors.ink,
+                      color: isFavorite ? AppPrimitives.turboRed500 : AppColors.ink,
                     ),
                   ),
                 ),
